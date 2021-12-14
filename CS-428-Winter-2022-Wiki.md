@@ -1,5 +1,3 @@
-# CS 428 Fall 2021 Wiki
-
 ## Introduction
 
 This wiki hosts our Kickstarter projects. After the projects have either been "funded" or "dropped," this site will hold the links to each project's Github page.
