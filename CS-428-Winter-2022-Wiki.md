@@ -3,12 +3,13 @@
 This wiki hosts our Kickstarter projects. After the projects have either been "funded" or "dropped," this site will hold the links to each project's Github page.
 
 ## Instructions
-* Create a new page from the wiki menu.
-* Post information regarding your project.
-* Edit this page.
-* Add a new line at the bottom of the numbered list with your idea.2
-* Link the entry mentioned in step 4 to the page created in steps 1-2.3
-* After the deadline for proposals are in, students will put their names on lists as a backers of projects, and will update the corresponding entry on the list below so it reflects the correct number of backers.
+1. Create a new page from the wiki menu.
+2. Post information in that new page regarding your project.
+3. Edit this home page.
+> a. Add a new line at the bottom of the numbered list with your idea.
+> b. Link that line to your new page by putting the name in double brackes ("[[name]]")
+> c. Put 
+4. After the deadline for proposals are in, students will put their names on lists as a backers of projects, and will update the corresponding entry on the list below so it reflects the correct number of backers.
 
 ## Notes
 
