@@ -22,9 +22,9 @@ After the deadline for proposals are in, students will put their names on lists 
 
 *#* | Project                                           | # of members
 ----|---------------------------------------------------|----------------------------
-0   | [[Frasgird]]                                      | 0
+0   | [[Frasgird]]                                      | 1
 1   | [[Starving Student App]]                          | 1
-2   | [[MyCoolProject]]                                 | 1
+2   | [[MyCoolProject]]                                 | 2
 
 
 
