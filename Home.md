@@ -27,6 +27,7 @@ After the deadline for proposals are in, students will put their names on lists 
 2   | [[MyCoolProject]]                                 | 1
 3   | [[Datify]]                                        | 1
 4   | [[Mentor Me]]                                     | 1
+5   | [[OTP Chat]]                                      | 1 
 
 
 
