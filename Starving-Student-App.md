@@ -21,7 +21,7 @@ So lets turn it into an app since we all have our phones on us anyway.
       - sort by category, name, distance
     - Favorite a deal
     - View location of deal
-    - Geofencing for deal redemption i.e. within 1 mile of location
+    - Geofencing for deal redemption *i.e.* within 1 mile of location
 
 2. Admin Portal
     - Web app that allows an admin to add, remove, or update deals including image, expiration, uses, etc.
