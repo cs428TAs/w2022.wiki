@@ -24,6 +24,7 @@ After the deadline for proposals are in, students will put their names on lists 
 ----|---------------------------------------------------|----------------------------
 0   | [[Frasgird]]                                      | 0
 1   | [[Starving Student App]]                          | 1
+2   | [[MyCoolProject]]                                 | 1
 
 
 
