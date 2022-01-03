@@ -1,10 +1,13 @@
-# Overview
-
+# Starving Student App (clone)
 Starving student cards are full of awesome coupons and deals, but they're bulky it's easy to just leave it at home rather than carry it around with you.
 
 So lets turn it into an app since we all have our phones on us anyway.
 
-# Proposed Technologies
+## Overview
+
+We're going to build an app around the idea of providing easy access to local deals for students. To do this we're going to be creating a hybrid app to be able to write code once, and have it work for iOs and Android right out of the gate. We are also going to create an admin portal to allow for content management so that the deals are always up-to-date and never stale.
+
+## Proposed Technologies
 
 ### App
 
@@ -14,7 +17,7 @@ So lets turn it into an app since we all have our phones on us anyway.
 
 - [Firebase](https://firebase.google.com/) for serverless backend, data storage, and admin portal hosting.
 
-# Proposed Features
+## Proposed Features
 
 1. App
     - View deals
@@ -26,6 +29,6 @@ So lets turn it into an app since we all have our phones on us anyway.
 2. Admin Portal
     - Web app that allows an admin to add, remove, or update deals including image, expiration, uses, etc.
 
-# Votes
+## Votes
 
 1. Matt Edwards
