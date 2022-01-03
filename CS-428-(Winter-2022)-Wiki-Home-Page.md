@@ -18,7 +18,7 @@ After the deadline for proposals are in, students will put their names on lists 
 2. Please keep at least one example line at the bottom of the list.
 3. Enclose your wiki page name in double square brackets in the first column to link to that page.
 
-## Final Projects
+## Proposed Projects
 
 *#* | Project                                           | # of members
 ----|---------------------------------------------------|----------------------------
