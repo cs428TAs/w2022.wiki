@@ -9,4 +9,4 @@ Mentor Me is a project that was started last year in CS 405 and currently has a 
 # TechStack
 We will be using Javascript React, css, html, mongoDB, node.js and various other npm packages
 
-Check out the live website that describes a little more about it at [[Allouo.com]] (this was the old name that was used before MentorMe)
+Check out the live website that describes a little more about it at [Allouo.com] (this was the old name that was used before MentorMe)
