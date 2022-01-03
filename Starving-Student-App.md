@@ -29,6 +29,6 @@ We're going to build an app around the idea of providing easy access to local de
 2. Admin Portal
     - Web app that allows an admin to add, remove, or update deals including image, expiration, uses, etc.
 
-## Votes
+## Interest
 
-1. Matt Edwards
+- Matt Edwards
