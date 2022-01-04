@@ -16,3 +16,6 @@ We will be using Javascript React, css, html, mongoDB, node.js and various other
 
 
 Check out the live website that describes a little more about it at https://allouo.com (this was the old name that was used before MentorMe)
+
+## Interested Persons
+- Matt Edwards
