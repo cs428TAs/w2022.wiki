@@ -10,5 +10,5 @@ Lets change that. I propose building an E2E messaging app / server utilizing one
 
 
 # You piqued my interest:
-Joseph Scholl
-Matt Edwards
+- Joseph Scholl
+- Matt Edwards
