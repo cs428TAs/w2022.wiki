@@ -19,4 +19,4 @@ Check out the live website that describes a little more about it at https://allo
 
 ## Interested Persons
 - Matt Edwards
-- Ricado Leite
+- Ricardo Leite
