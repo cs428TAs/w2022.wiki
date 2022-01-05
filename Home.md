@@ -26,7 +26,7 @@ After the deadline for proposals are in, students will put their names on lists 
 1   | [[Starving Student App]]                          | 2
 2   | [[Datify]]                                        | 2
 3   | [[Mentor Me]]                                     | 2
-4   | [[OTP Chat]]                                      | 1 
+4   | [[OTP Chat]]                                      | 2 
 5   | [[Buddy Study]]                                   | 1
 
 
