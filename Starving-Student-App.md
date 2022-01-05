@@ -32,3 +32,4 @@ We're going to build an app around the idea of providing easy access to local de
 ## Interest
 
 - Matt Edwards
+- Jason Anderson
