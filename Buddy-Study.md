@@ -8,7 +8,7 @@ Buddy Study is an idea for a web app that allows students to study flashcards in
 * node.js
 * mongoDB
 
-# Project for this Semester (Starting from scratch)
+# Project for this semester (starting from scratch)
 * Create basic web app interface using React or Vue 
 * Support user accounts and authentication
 * Allow students to create flashcards and import flashcards from Quizlet
