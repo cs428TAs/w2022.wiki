@@ -23,7 +23,7 @@ After the deadline for proposals are in, students will put their names on lists 
 *#* | Project                                           | # of members
 ----|---------------------------------------------------|----------------------------
 0   | [[Frasgird]]                                      | 0
-1   | [[Starving Student App]]                          | 1
+1   | [[Starving Student App]]                          | 2
 2   | [[Datify]]                                        | 1
 3   | [[Mentor Me]]                                     | 3
 4   | [[OTP Chat]]                                      | 1 
