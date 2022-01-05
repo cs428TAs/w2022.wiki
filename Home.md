@@ -29,5 +29,6 @@ After the deadline for proposals are in, students will put their names on lists 
 4   | [[OTP Chat]]                                      | 3 
 5   | [[Buddy Study]]                                   | 1
 6   | [[Rook]]                                          | 1
+7   | [[Social Scripture Study]]                        | 1
 
 
