@@ -1,7 +1,7 @@
 # Overview
 Buddy Study is an idea for a web app that allows students to study flashcards in a much more fun way. They will be able to create study sets (or import from Quizlet) and play group games with other students.
 
-# TechStack
+# Tech Stack
 * Javascript React / Vue
 * css
 * html
