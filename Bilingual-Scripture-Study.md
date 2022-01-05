@@ -6,7 +6,7 @@ I started this project for my User Experience class. Me and my partner built a f
 
 ## Current functionality
 The app can read json files of the Book of Mormon and display them and the book system:
-
+![Image](https://lh3.googleusercontent.com/lQxfmoeWZT0pdpzp6s1Q4D3k8RYgTpnOqqDBubISSPvRAdAbTyTkoZiVw7OYZMa3x8YceBZrRaLXNr_O-hnNp47OgcBPcop7W_CY7000BqCL-12OOxM32MORiP6Qtpe6NJ481akpfcQi2pviLo0KeJxjTK3llGQLtvaWJwnZdkpHi1AC3_Siw0zvyaMnzYHvIzFe6O721qriZkCpTjzn9nk5tAsgZtoecC-ZZ3SGlIMHeqKJ-7IpkRAxFC_fJ5_JtSZOMhKCHgrCidAcpuRNOC7R4LEns09ZMkEgXMGnXR7Asl2NmpQGbFnJY_dDHSbYzBdH6BNKkrlGL9Vcs3upkR8S-oEaZ7p08pdtpha6b3fPCjQXu66cp9ZY339WCKoNBKhnLlUZycUgTKcM4cKH8_668b1v5JFpMFGec6qesPnqUZC_mcNJ0K_6gXJhaBskgxA7uOYzRWZNrIeZhKcx4VQLPViBFAbWA-TmNUGbgIwSml5Ujm0zIYpFbNc0XC8FxhknfLAuJv9xF2ykIbEWe9-ZGq425sbWHuhPXNe_csmAbknmae3mTJmXHFPFjkIckdcPqqHjFcmzv1yBhpA3kQkp1Q5O4w1k3UhNPPqx5EyWAeh-1oWOJi8Lz5FET_T2HnhICkWZ9s8l9lNdEq_UZ376ChH6izD8vAWl6UY26YRRp4mhFHUfjuYh7aRnFfH3RBfHTrytf7IPsJScku-Nc-I=w401-h866-no?authuser=3)
 ![Navigation screen](https://photos.app.goo.gl/wLYwFNyb5nY5ZWnV7)
 
 Then you can read the scriptures in both languages, or just choose one or the other by swiping:
