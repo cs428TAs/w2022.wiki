@@ -30,5 +30,5 @@ After the deadline for proposals are in, students will put their names on lists 
 5   | [[Buddy Study]]                                   | 1
 6   | [[Rook]]                                          | 1
 7   | [[Social Scripture Study]]                        | 1
-
+8   | [[Bilingual Scripture Study]]                     | 1
 
