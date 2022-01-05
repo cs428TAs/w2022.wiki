@@ -24,10 +24,9 @@ After the deadline for proposals are in, students will put their names on lists 
 ----|---------------------------------------------------|----------------------------
 0   | [[Frasgird]]                                      | 0
 1   | [[Starving Student App]]                          | 1
-2   | [[MyCoolProject]]                                 | 1
-3   | [[Datify]]                                        | 1
-4   | [[Mentor Me]]                                     | 2
-5   | [[OTP Chat]]                                      | 1 
+2   | [[Datify]]                                        | 1
+3   | [[Mentor Me]]                                     | 2
+4   | [[OTP Chat]]                                      | 1 
 
 
 
