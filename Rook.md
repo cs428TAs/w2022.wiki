@@ -4,6 +4,7 @@ Rook is a card game, and is the basis to Skull King and other similar games. It'
 I would propose making a game of Rook that can be multiplayer. This would likely be in Unity, but I'm open to any other framework if anyone has any ideas. 
 ## Interested
 Joseph Corey
+
 Calvin Fischer
 
 Cole Monson (I don't know unity, but I love rook :) )
