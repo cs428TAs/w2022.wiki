@@ -1,0 +1,23 @@
+# Introduction to Azul
+
+Azul is a really fun game. In the game Azul, players take turns drafting colored tiles from suppliers to their player board. Later in the round, players score points based on how they've placed their tiles to decorate the palace. Extra points are scored for specific patterns and completing sets; wasted supplies harm the player's score. The player with the most points at the end of the game wins.(https://boardgamegeek.com/boardgame/230802/azul)
+
+<img src="https://cf.geekdo-images.com/tz19PfklMdAdjxV9WArraA__imagepage/img/K2rwaCiB7-p41iVG3_BCdUDBo8o=/fit-in/900x600/filters:no_upscale():strip_icc()/pic3718275.jpg" alt="Azul Box" width="200"/>
+<img src="https://cf.geekdo-images.com/h4v9mAI2DurBCMpwnLyjaA__imagepage/img/l-YITAzCWCfO9eeMaklnwRewFfc=/fit-in/900x600/filters:no_upscale():strip_icc()/pic3720015.jpgg" alt="Azul Box" width="200"/>
+
+# The Problem
+
+Azul is really fun with other people. I especially love to play it with my mom, but she lives in Washington. There are versions of it online but no versions in app form. 
+
+# Solution
+
+We would build an AWS server (running on Fargate or using Lambda and DynamoDB) that could manage two player games on android apps probably running on nodejs. We could probably use the native java framework for the front end if that's what everyone knows but I'm sure there is a better option.
+
+# Interested
+
+- Calvin Fischer
+- you?
+
+# Ideas
+
+write em here
