@@ -6,3 +6,6 @@ I want to build a platform, likely an app, that allows people to do this. You ca
 
 ## Stretch goals
 I envision this potentially being an uplifting religious sort of social media, where you can like and comment on what other people say and have discussions about gospel insights and ideas. I also envision there being many different kinds of scriptures (the Bible, Book of Mormon, Quaran) so that other faiths can have similar insights and experiences, too. 
+
+## Interested
+Joseph Corey
