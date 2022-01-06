@@ -1,5 +1,5 @@
 # Description
-There is an unofficial disc golf course on BYU campus. I'm pretty sure it was made up years ago by the BYU Men's Ultimate team. Anyway, because it is unofficial, there are no markers indicating where each hole starts or ends, or the par for each hole. I propose we make an app to solve those problems.
+There is an unofficial disc golf course on BYU campus. I'm pretty sure it was made up years ago by members of the BYU Men's and Women's Ultimate teams. Anyway, because it is unofficial, there are no markers indicating where each hole starts or ends, or the par for each hole. I propose we make an app to solve those problems.
 
 ## Features
 * Map coordinates and photos to help users find where to start and end each hole
