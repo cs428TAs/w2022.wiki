@@ -32,4 +32,4 @@ After the deadline for proposals are in, students will put their names on lists 
 7   | [[Social Scripture Study]]                        | 1
 8   | [[Bilingual Scripture Study]]                     | 1
 9   | [[Tile Factory (Azul Clone)]]                     | 1
-10  | [[BYU Campus Disc Golf]]                          | 1
+10  | [[BYU Campus Disc Golf]]                          | 2
