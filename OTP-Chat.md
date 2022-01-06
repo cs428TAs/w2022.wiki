@@ -12,3 +12,4 @@ Lets change that. I propose building an E2E messaging app / server utilizing one
 # You piqued my interest:
 - Joseph Scholl
 - Matt Edwards
+- Calvin Fischer (though i'd add that RSA is easily replaced by [other](https://en.wikipedia.org/wiki/Supersingular_isogeny_key_exchange) trapdoor functions strong against quantum attacks and [AES](https://qvault.io/cryptography/is-aes-256-quantum-resistant/#:~:text=Symmetric%20encryption%2C%20or%20more%20specifically,key%20sizes%20are%20large%20enough.&text=Grover's%20algorithm%20can%20reduce%20the,time%20to%20its%20square%20root.) is not vulnerable to a quantum attack, this is still a cool project, also [something to think about](https://freedom-to-tinker.com/2015/03/25/be-wary-of-one-time-pads-and-other-crypto-unicorns/#:~:text=The%20one%2Dtime%20pad%20is,ciphertext%20C%20%3D%20M%20%E2%8A%95%20K.))
