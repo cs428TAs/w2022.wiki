@@ -16,6 +16,7 @@ We would build an AWS server (running on Fargate or using Lambda and DynamoDB) t
 # Interested
 
 - Calvin Fischer
+- Cole Monson
 - you?
 
 # Ideas
