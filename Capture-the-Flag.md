@@ -6,7 +6,7 @@ Bases will be protected by turrets and by enemy units. When killed units will re
 
 This game will be created in unity using c#. There are a variety of short tutorials online to teach how to do each of the items below. 
 
-Major things to implement:
+## Major things to implement:
 
 Basic Enemy AI
 Basic Inventory
@@ -16,7 +16,9 @@ Character and terrain assets will either be downloaded or created using blender
 
 This is a project that should be relatively simple to get working, but has a lot of room for expansion and creativity.
 
-
+## Interested
+Adam Johnson
+Peter Seely
 
 
 
