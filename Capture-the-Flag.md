@@ -8,11 +8,12 @@ This game will be created in unity using c#. There are a variety of short tutori
 
 ## Major things to implement:
 
-Basic Enemy AI
-Basic Inventory
-Shooting
-Life points
-Character and terrain assets will either be downloaded or created using blender
+* Basic Enemy AI
+* Basic Inventory
+* Shooting
+* Life points
+* Character and terrain assets will either be downloaded or created using blender
+* If we make all characters use the same futuristic armor, animation should be easy or we can download pre-animated characters
 
 This is a project that should be relatively simple to get working, but has a lot of room for expansion and creativity.
 
