@@ -8,6 +8,7 @@ This game will be created in unity using c#. There are a variety of short tutori
 
 ## Major things to implement:
 
+* Basic Game Mechanics
 * Basic Enemy AI
 * Basic Inventory
 * Shooting
