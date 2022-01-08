@@ -1,6 +1,6 @@
 # Capture the Flag First Person Shooter Game
 
-Simple futuristic capture the flag game. The goal is to get the enemy flag and bring it back to base without getting killed. 
+Simple, futuristic, capture the flag game. The goal is to get the enemy flag and bring it back to base without getting killed. 
 
 Bases will be protected by turrets and by enemy units. When killed units will re-spawn after a set amount of time.
 
@@ -15,7 +15,7 @@ This game will be created in unity using c#. There are a variety of short tutori
 * Character and terrain assets will either be downloaded or created using blender
 * If we make all characters use the same futuristic armor, animation should be easy or we can download pre-animated characters
 
-This is a project that should be relatively simple to get working, but has a lot of room for expansion and creativity.
+This is a project that should be relatively simple to get working, but has a lot of room for expansion and creativity. Should be a lot of fun to work on!
 
 ## Interested
 * Adam Johnson
