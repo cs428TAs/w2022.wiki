@@ -7,9 +7,9 @@ This project is nearing completion! And I WILL take it live one way or another. 
 Who knows, maybe you're a car nut like me and you'll want to continue working on the project after the semester ends. I intend to make this project profitable, and I am open to those who may want to join me in continuing to improve the project (and reaping the benefits) after the semester ends!
 
 ## Motivation
-Do you know the last time your oil was changed? Most people don't. If you do know, then what about your engine coolant? What about your transmission fluid? Cars require more than just motor oil to operate reliably for years and thousands of miles. Most people don't know what maintenance their car requires beyond just the basic oil change. They simply wait for the "service" light to come on, and then take their car to the quick lube shop.
+Do you know the last time your oil was changed? What about your engine coolant? What about your transmission fluid? Cars require more than just motor oil to operate reliably for years and thousands of miles. Most people don't know what maintenance their car requires beyond just the basic oil change. They simply wait for the "service" light to come on, and then take their car to the quick lube shop.
 
-This approach to car maintenance leaves you at the mercy of quick lube salesmen to tell you what sort of maintenance you need and when you need it. It also leads to all maintenance items but the motor oil changes getting skipped.
+This approach to car maintenance leaves you at the mercy of quick lube salesmen to tell you what sort of maintenance you need and when you need it. It also leads to all maintenance items but the motor oil changes getting skipped, which leads to reduced reliability and costly and avoidable repairs becoming necessary.
 
 There is a better way!
 
