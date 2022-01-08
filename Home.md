@@ -1,4 +1,4 @@
-## Introduction
+1. ## Introduction
 
 This wiki hosts our Kickstarter projects. After the projects have either been "funded" or "dropped," this site will hold the links to each project's Github page.
 
@@ -33,4 +33,4 @@ After the deadline for proposals are in, students will put their names on lists 
 8   | [[Bilingual Scripture Study]]                     | 1
 9   | [[Tile Factory (Azul Clone)]]                     | 2
 10  | [[BYU Campus Disc Golf]]                          | 2
-10  | [Ride Tracker](https://github.com/cs428TAs/w2022/wiki/Ride-Tracker)                        | 1
+11  | [Ride Tracker](https://github.com/cs428TAs/w2022/wiki/Ride-Tracker)                        | 1
