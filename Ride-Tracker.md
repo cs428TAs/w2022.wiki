@@ -1,6 +1,29 @@
 # Ride Tracker
 Ride tracker is a web app that allows users to create and view vehicle maintenance records. It is built on Node and Express, and utilizes a PostgreSQL database for the storing and retrieval of maintenance records.
 
+## JOIN MY GROUP!
+This project is nearing completion! And I WILL take it live one way or another. I'm also using this as a semester project in another class so there are already multiple people collaborating to make it better. Join the fun and be a part of a project that you will actually use when the semester is over.
+
+Who knows, maybe you're a car nut like me and you'll want to continue working on the project after the semester ends. I intend to make this project profitable, and I am open to those who may want to join me in continuing to improve the project (and reaping the benefits) after the semester ends!
+
+## Motivation
+Do you know the last time your oil was changed? Most people don't. If you do know, then what about your engine coolant? What about your transmission fluid? Cars require more than just motor oil to operate reliably for years and thousands of miles. Most people don't know what maintenance their car requires beyond just the basic oil change. They simply wait for the "service" light to come on, and then take their car to the quick lube shop.
+
+This approach to car maintenance leaves you at the mercy of quick lube salesmen to tell you what sort of maintenance you need and when you need it. It also leads to all maintenance items but the motor oil changes getting skipped.
+
+There is a better way!
+
+Enjoy the peace of mind that comes from knowing exactly what and when work was done to your car, and when you next need to get service completed. Ride tracker is a cloud-based web app, so you'll never lose your records. Records are also attached to the car, so when you sell you car you can easily transfer the records over to the new owner.
+
+## Work Completed
+The app is already nearing completion. I need to finish setting up passport.js so users can start logging in to their accounts and seeing their "garage". Once that's working, it should be really easy to add the functionality to add maintenance records, vehicles, etc.
+
+I've also already bought the domain ridetracker.io
+
+Once we do a few basic things to finish this project, we can actually go live!
+
+The next section is copied from my git repo for this project. This is to give you an idea of how easy it is to get going on this and start coding.
+
 ## Getting Started
 
 #### 1. Clone the code repository.
