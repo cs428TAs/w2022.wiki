@@ -18,8 +18,8 @@ This game will be created in unity using c#. There are a variety of short tutori
 This is a project that should be relatively simple to get working, but has a lot of room for expansion and creativity.
 
 ## Interested
-Adam Johnson
-Peter Seely
+* Adam Johnson
+* Peter Seely
 
 
 
