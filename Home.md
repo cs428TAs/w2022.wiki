@@ -28,11 +28,11 @@ After the deadline for proposals are in, students will put their names on lists 
 3   | [[Mentor Me]]                                     | 2
 4   | [[OTP Chat]]                                      | 4 
 5   | [[Buddy Study]]                                   | 1
-6   | [[Rook]]                                          | 4
+6   | [[Rook]]                                          | 5
 7   | [[Social Scripture Study]]                        | 1
 8   | [[Bilingual Scripture Study]]                     | 1
 9   | [[Tile Factory (Azul Clone)]]                     | 3
 10  | [[BYU Campus Disc Golf]]                          | 2
 11  | [Ride Tracker](https://github.com/cs428TAs/w2022/wiki/Ride-Tracker)                        | 1
-12  | [[Capture the Flag]]                              | 3
+12  | [[Capture the Flag]]                              | 4
 13  | [[Forget Me Not]]                                 | 1
