@@ -21,6 +21,7 @@ This is a project that should be relatively simple to get working, but has a lot
 ## Interested
 * Adam Johnson
 * Peter Seely
+* Ben Millett (Little experience in C# but open to learning)
 
 
 
