@@ -22,6 +22,7 @@ This is a project that should be relatively simple to get working, but has a lot
 * Adam Johnson
 * Peter Seely
 * Ben Millett (Little experience in C# but open to learning)
+* Nate Roylance (Also little C# experience but fast learner)
 
 
 
