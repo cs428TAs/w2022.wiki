@@ -17,3 +17,4 @@ It will need to be developed for a mobile device, obviously. I do not have exper
 ## Interested Persons
 * Jake Reeves
 * Calvin Fischer
+* Will Hainsworth
