@@ -34,4 +34,4 @@ After the deadline for proposals are in, students will put their names on lists 
 9   | [[Tile Factory (Azul Clone)]]                     | 3
 10  | [[BYU Campus Disc Golf]]                          | 2
 11  | [Ride Tracker](https://github.com/cs428TAs/w2022/wiki/Ride-Tracker)                        | 1
-12  | [[Capture the Flag]]                              | 2
+12  | [[Capture the Flag]]                              | 3
