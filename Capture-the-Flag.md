@@ -1,4 +1,4 @@
-# Capture the Flag First
+# Capture the Flag
 ## First Person Shooter Game
 
 Simple, futuristic, capture the flag game. The goal is to get the enemy flag and bring it back to base without getting killed. 
