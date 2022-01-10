@@ -20,6 +20,7 @@ We would build an AWS server (running on Fargate or using Lambda and DynamoDB) t
 - Ben Millett
 - Connor Jensen
 - Gary Crye (never played Azul, but I'm familiar with the tech stack)
+- Cameron Haar
 - you?
 
 # Ideas
