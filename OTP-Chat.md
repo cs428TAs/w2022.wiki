@@ -11,8 +11,8 @@ Lets change that. I propose building an E2EE messaging app / server utilizing on
 
 -----
 If forking a messenger app that runs on the matrix.org protocol, I think the scope of this project would have two main parts. 
-A) Handling the distribution between cellphones of the one time pads(nfc, bluetooth, otg, qr codes even??). 
-B) creating a way to create/capture entropy from user input to create the pads. 
+- A) Handling the distribution between cellphones of the one time pads(nfc, bluetooth, otg, qr codes even??). 
+- B) creating a way to create/capture entropy from user input to create the pads. 
 
 # You piqued my interest:
 - Joseph Scholl
