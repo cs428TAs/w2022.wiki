@@ -22,7 +22,7 @@ After the deadline for proposals are in, students will put their names on lists 
 
 *#* | Project                                           | # of members
 ----|---------------------------------------------------|----------------------------
-0   | [[Frasgird]]                                      | 1
+0   | [[Frasgird]]                                      | 2
 1   | [[Starving Student App]]                          | 2
 2   | [[Datify]]                                        | 3
 3   | [[Mentor Me]]                                     | 3
@@ -35,6 +35,6 @@ After the deadline for proposals are in, students will put their names on lists 
 10  | [[BYU Campus Disc Golf]]                          | 3
 11  | [Ride Tracker](https://github.com/cs428TAs/w2022/wiki/Ride-Tracker)                        | 1
 12  | [[Capture the Flag]]                              | 4
-13  | [[Forget Me Not]]                                 | 1
+13  | [[Forget Me Not]]                                 | 2
 14  | [[B2B music lesson service]]                      | 1
 15  | [[OctoWeather]]                                   | 1
