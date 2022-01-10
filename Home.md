@@ -35,7 +35,7 @@ After the deadline for proposals are in, students will put their names on lists 
 10  | [[BYU Campus Disc Golf]]                          | 3
 11  | [Ride Tracker](https://github.com/cs428TAs/w2022/wiki/Ride-Tracker)                        | 1
 12  | [[Capture the Flag]]                              | 5
-13  | [[Forget Me Not]]                                 | 3
+13  | [[Forget Me Not]]                                 | 4
 14  | [[B2B music lesson service]]                      | 1
 15  | [[OctoWeather]]                                   | 3
 16  | [[Multiplayer Balloon Bursting Game]]             | 2
