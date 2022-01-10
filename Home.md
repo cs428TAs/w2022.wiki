@@ -36,6 +36,6 @@ After the deadline for proposals are in, students will put their names on lists 
 11  | [Ride Tracker](https://github.com/cs428TAs/w2022/wiki/Ride-Tracker)                        | 1
 12  | [[Capture the Flag]]                              | 5
 13  | [[Forget Me Not]]                                 | 6
-14  | [[B2B music lesson service]]                      | 1
+14  | [[B2B music lesson service]]                      | 2
 15  | [[OctoWeather]]                                   | 3
 16  | [[Multiplayer Balloon Bursting Game]]             | 2
