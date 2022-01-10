@@ -28,7 +28,7 @@ After the deadline for proposals are in, students will put their names on lists 
 3   | [[Mentor Me]]                                     | 3
 4   | [[OTP Chat]]                                      | 4 
 5   | [[Buddy Study]]                                   | 2
-6   | [[Rook]]                                          | 6
+6   | [[Rook]]                                          | 7
 7   | [[Social Scripture Study]]                        | 1
 8   | [[Bilingual Scripture Study]]                     | 1
 9   | [[Tile Factory (Azul Clone)]]                     | 4
