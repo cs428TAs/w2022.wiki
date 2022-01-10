@@ -12,11 +12,14 @@ This game will be created in unity using c#. There are a variety of short tutori
 * Basic Enemy AI
 * Basic Inventory
 * Shooting
-* Life points
+* Taking damage
 * Character and terrain assets will either be downloaded or created using blender
 * If we make all characters use the same futuristic armor, animation should be easy or we can download pre-animated characters
 
-This is a project that should be relatively simple to get working, but has a lot of room for expansion and creativity. Should be a lot of fun to work on!
+### Resources
+https://unity.com/how-to/learning-c-sharp-unity-beginners
+
+This is a project that should be relatively simple to get working, but has a lot of room for expansion and creativity. It'll be a lot of fun to work on!
 
 ## Interested
 * Adam Johnson
