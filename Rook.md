@@ -10,3 +10,5 @@ Calvin Fischer
 Cole Monson (I don't know unity, but I love rook :) )
 
 Ben Millett (Same as Cole, very open to learning Unity though!)
+
+Connor Jensen (I actually implemented a 5 person variant of rook as a personal project in the past)
