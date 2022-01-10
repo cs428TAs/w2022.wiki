@@ -9,6 +9,9 @@ One time pads have unbreakable future-proof encryption (with a couple of assumpt
 Lets change that. I propose building an E2E messaging app / server utilizing one time pads. Possibly forking code from existing projects like matrix.org or anything else that is expedient. Any ideas?
 
 
+-----
+
+
 # You piqued my interest:
 - Joseph Scholl
 - Matt Edwards
