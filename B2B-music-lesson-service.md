@@ -12,3 +12,4 @@ the project would be implementing a website/app that would manage this exchange
 
 Interested people:
 connor jensen
+Ryan Hill
