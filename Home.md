@@ -37,4 +37,4 @@ After the deadline for proposals are in, students will put their names on lists 
 12  | [[Capture the Flag]]                              | 5
 13  | [[Forget Me Not]]                                 | 3
 14  | [[B2B music lesson service]]                      | 1
-15  | [[OctoWeather]]                                   | 2
+15  | [[OctoWeather]]                                   | 3
