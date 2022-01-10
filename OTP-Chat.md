@@ -6,11 +6,13 @@ But I understand that most of the standard encryption methods used today (RSA, A
 
 One time pads have unbreakable future-proof encryption (with a couple of assumptions) so why don't we see them more? Almost nobody uses them. 
 
-Lets change that. I propose building an E2E messaging app / server utilizing one time pads. Possibly forking code from existing projects like matrix.org or anything else that is expedient. Any ideas?
+Lets change that. I propose building an E2EE messaging app / server utilizing one time pads. Possibly forking code from existing projects like matrix.org or anything else that is expedient. Any ideas?
 
 
 -----
-
+If forking a messenger app that runs on the matrix.org protocol, I think the scope of this project would have two main parts. 
+A) Handling the distribution between cellphones of the one time pads(nfc, bluetooth, otg, qr codes even??). 
+B) creating a way to create/capture entropy from user input to create the pads. 
 
 # You piqued my interest:
 - Joseph Scholl
