@@ -16,8 +16,7 @@ This game will be created in unity using c#. There are a variety of short tutori
 * Character and terrain assets will either be downloaded or created using blender
 * If we make all characters use the same futuristic armor, animation should be easy or we can download pre-animated characters
 
-### Resources
-https://unity.com/how-to/learning-c-sharp-unity-beginners
+https://unity.com/how-to/programming-unity
 
 This is a project that should be relatively simple to get working, but has a lot of room for expansion and creativity. It'll be a lot of fun to work on!
 
