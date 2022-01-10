@@ -16,3 +16,4 @@ This game will be created online with a small bit of React, Less / CSS, HTML Can
 
 ## Interested
 * Nate Roylance
+* Cole Monson
