@@ -16,3 +16,4 @@ Buddy Study is an idea for a web app that allows students to study flashcards in
 
 ## Interested Persons
 - Jason Anderson
+- Gary Crye
