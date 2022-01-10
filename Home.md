@@ -30,12 +30,12 @@ After the deadline for proposals are in, students will put their names on lists 
 5   | [[Buddy Study]]                                   | 2
 6   | [[Rook]]                                          | 7
 7   | [[Social Scripture Study]]                        | 1
-8   | [[Bilingual Scripture Study]]                     | 1
+8   | [[Bilingual Scripture Study]]                     | 2
 9   | [[Tile Factory (Azul Clone)]]                     | 4
 10  | [[BYU Campus Disc Golf]]                          | 3
 11  | [Ride Tracker](https://github.com/cs428TAs/w2022/wiki/Ride-Tracker)                        | 1
 12  | [[Capture the Flag]]                              | 5
-13  | [[Forget Me Not]]                                 | 4
+13  | [[Forget Me Not]]                                 | 5
 14  | [[B2B music lesson service]]                      | 1
 15  | [[OctoWeather]]                                   | 3
 16  | [[Multiplayer Balloon Bursting Game]]             | 2
