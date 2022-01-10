@@ -38,4 +38,3 @@ After the deadline for proposals are in, students will put their names on lists 
 13  | [[Forget Me Not]]                                 | 8
 14  | [[B2B music lesson service]]                      | 2
 15  | [[OctoWeather]]                                   | 3
-16  | [[Multiplayer Balloon Bursting Game]]             | 2
