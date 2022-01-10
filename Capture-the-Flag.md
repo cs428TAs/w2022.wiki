@@ -17,8 +17,9 @@ This game will be created in unity using c#. There are a variety of short tutori
 * If we make all characters use the same futuristic armor, animation should be easy or we can download pre-animated characters
 
 https://unity.com/how-to/programming-unity
+https://docs.unity3d.com/Manual/index.html
 
-This is a project that should be relatively simple to get working, but has a lot of room for expansion and creativity. It'll be a lot of fun to work on!
+This is a project that should be relatively simple to get working, but has a lot of room for expansion and creativity. I believe it'll be a lot of fun to work on!
 
 ## Interested
 * Adam Johnson
