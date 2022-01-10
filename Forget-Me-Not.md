@@ -7,3 +7,4 @@ The basic premise of this app is that it helps avoid these months or years of ac
 The app has opportunities for more features, like tracking birthdays, anniversaries, etc., but I believe in starting small and building up from there.
 
 # Interested
+Joseph Scholl
