@@ -14,6 +14,10 @@ It will need to be developed for a mobile device, obviously. I do not have exper
 ## Links
 [Here](https://docs.google.com/spreadsheets/d/1ix7LmrL-aoMdsik94CFWLcf2Dvew1MkZbePTryV1OOw/edit?usp=sharing) is a google doc explaining the basic info about each hole
 
-## Interested Persons
+## Group Members
 * Jake Reeves
-* Calvin Fischer
+* Connor Bunch
+* Matt Edwards
+* Rebecca Ashcraft
+* Stephen Hales
+* Will Hainsworth
