@@ -27,7 +27,7 @@ After the deadline for proposals are in, students will put their names on lists 
 5   | [[Buddy Study]]                                   | 3
 6   | [[Rook]]                                          | 7
 9   | [[Tile Factory (Azul Clone)]]                     | 6.
-10  | [[BYU Campus Disc Golf]]                          | 4
+10  | [[BYU Campus Disc Golf]]                          | 6
 11  | [Ride Tracker](https://github.com/cs428TAs/w2022/wiki/Ride-Tracker)                        | 1
 12  | [[Capture the Flag]]                              | 6
 13  | [[Forget Me Not]]                                 | 8
