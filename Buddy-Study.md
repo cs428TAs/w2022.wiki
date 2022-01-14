@@ -14,7 +14,7 @@ Buddy Study is an idea for a web app that allows students to study flashcards in
 * Allow students to create flashcards and import flashcards from Quizlet
 * Create a basic trivia speed game. (Choose a study set, each member of game gets the same random question and whoever chooses the correct answer first wins the round)
 
-## Interested Persons
+## Developer Group
 - Jason Anderson
 - Signyoung Park
 - Isaac Smith
