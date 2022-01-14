@@ -1,17 +1,18 @@
 # Overview
-Buddy Study is an idea for a web app that allows students to study flashcards in a much more fun way. They will be able to create study sets (or import from Quizlet) and play group games with other students.
+Buddy Study is an idea for a web app that allows students to study flashcards in a much more fun way. They will be able to create study sets and play group games with other students. This will help students learn large amounts of test material in a way that is both engaging and social.
 
 # Tech Stack
-* Javascript React / Vue
+* Svelte
 * css
 * html
-* node.js
+* javascript
 * mongoDB
 
 # Project for this semester (starting from scratch)
-* Create basic web app interface using React or Vue 
+* Create basic web app interface using Svelte
+* Backend using express and Axios API
 * Support user accounts and authentication
-* Allow students to create flashcards and import flashcards from Quizlet
+* Allow students to create study sets with flashcards (Import from Quizlet if time permits)
 * Create a basic trivia speed game. (Choose a study set, each member of game gets the same random question and whoever chooses the correct answer first wins the round)
 
 ## Developer Group
