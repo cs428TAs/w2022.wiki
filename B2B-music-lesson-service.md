@@ -11,7 +11,7 @@ thus the proposed solution is to provide a service where a business can pay to h
 the project would be implementing a website/app that would manage this exchange
 
 Interested people:
-connor jensen
-Ryan Hill
-Jaeyoung Park
-Ammon Warnick
+Connor jensen,
+Ryan Hill,
+Jaeyoung Park,
+Ammon Warnick,
