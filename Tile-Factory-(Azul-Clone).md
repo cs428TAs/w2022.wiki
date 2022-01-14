@@ -13,17 +13,12 @@ Azul is really fun with other people. I especially love to play it with my mom, 
 
 We would build an AWS server (running on Fargate or using Lambda and DynamoDB) that could manage two player games on android apps probably running on nodejs. We could probably use the native java framework for the front end if that's what everyone knows but I'm sure there is a better option.
 
-# Interested
+# Team
 
 - Calvin Fischer
 - Cole Monson
-- Ben Millett
-- Connor Jensen
-- Gary Crye (never played Azul, but I'm familiar with the tech stack)
 - Cameron Haar
-- Adam Johnson
-- you?
+- David Roy
 
 # Ideas
 
-write em here
