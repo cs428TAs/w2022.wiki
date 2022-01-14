@@ -24,7 +24,7 @@ After the deadline for proposals are in, students will put their names on lists 
 ----|---------------------------------------------------|----------------------------
 0   | [[Frasgird]]                                      | 3
 4   | [[OTP Chat]]                                      | 4 
-5   | [[Buddy Study]]                                   | 3
+5   | [[Buddy Study]]                                   | 4
 6   | [[Rook]]                                          | 7
 9   | [[Tile Factory (Azul Clone)]]                     | 6.
 10  | [[BYU Campus Disc Golf]]                          | 6
