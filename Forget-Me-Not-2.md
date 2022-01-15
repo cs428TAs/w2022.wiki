@@ -5,6 +5,20 @@ The basic premise of this app is that it helps avoid these months or years of ac
 
 The app has opportunities for more features, like tracking birthdays, anniversaries, etc., but I believe in starting small and building up from there.
 
+# Approach
+We're going to build a mobile app (likely using Flutter) that has the following features:
+* User can see a list of people they want to be reminded to talk to
+  * These people can be added/removed from list
+  * User can edit reminder frequency per person
+  * Reminder timer is reset by marking a date of meaningful communication
+* App pushes notifications to user as designated time limit approaches
+
+Ideally, it will also include some of the following features as well, though these are lower priority:
+* Birthday reminders
+* Ability to import people directly from user's contacts
+* Cloud-based storage
+* Companion web application
+
 # Team Members
 Ryan King
 Ben Millett
