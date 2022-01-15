@@ -22,12 +22,11 @@ https://docs.unity3d.com/Manual/index.html
 
 This is a project that should be relatively simple to get working, but has a lot of room for expansion and creativity. I believe it'll be a lot of fun to work on!
 
-## Interested
+## Team Members
 * Adam Johnson
 * Peter Seely
-* Ben Millett (Little experience in C# but open to learning)
 * Nate Roylance (Also little C# experience but fast learner)
-* Kyle Rogers (Similar to Ben and Nate)
-* Mackay Chandler
+* Joel Battaglia
+* Joseph Scholl
 
 
