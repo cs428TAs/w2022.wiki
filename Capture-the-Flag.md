@@ -17,8 +17,21 @@ This game will be created in unity using c#. There are a variety of short tutori
 * Character and terrain assets will either be downloaded or created using blender
 * If we make all characters use the same futuristic armor, animation should be easy or we can download pre-animated characters
 
-https://unity.com/how-to/programming-unity
-https://docs.unity3d.com/Manual/index.html
+## Progress Phases
+### Phase 1
+* Learning Unity
+* Simple geometric shape game
+* Simple enemy AI
+* Single Map
+### Phase 2
+* Futuristic 3D Models
+* Multiple Maps
+* Advanced enemy AI (different roles)
+### Phase 3
+* Lighting
+* Networking/Server/Multiplayer
+* Terrain Generation
+
 
 This is a project that should be relatively simple to get working, but has a lot of room for expansion and creativity. I believe it'll be a lot of fun to work on!
 
