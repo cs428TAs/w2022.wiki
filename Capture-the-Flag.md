@@ -7,15 +7,15 @@ Bases will be protected by turrets and by enemy units. When killed units will re
 
 This game will be created in unity using c#. There are a variety of short tutorials online to teach how to do each of the items below. 
 
-## Major things to implement:
+## Areas of Focus
 
-* Basic Game Mechanics
+* Capture the flag rules
+** Re-spawn on death
+** Win after capturing enemy flag and bringing it back to base
 * Basic Enemy AI
 * Basic Inventory
 * Shooting
 * Taking damage
-* Character and terrain assets will either be downloaded or created using blender
-* If we make all characters use the same futuristic armor, animation should be easy or we can download pre-animated characters
 
 ## Progress Phases
 ### Phase 1
@@ -25,6 +25,7 @@ This game will be created in unity using c#. There are a variety of short tutori
 * Simple geometric shape game prototype
 * Simple enemy AI
 ### Phase 2
+* Start menu
 * Futuristic 3D Models
 * Multiple Maps
 * Advanced enemy AI (different roles)
