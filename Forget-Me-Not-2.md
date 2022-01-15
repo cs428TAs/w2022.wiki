@@ -21,7 +21,11 @@ Ideally, it will also include some of the following features as well, though the
 
 # Team Members
 Ryan King
+
 Ben Millett
+
 Connor Mattson
+
 Parker Nichols
+
 Taeho Kim
