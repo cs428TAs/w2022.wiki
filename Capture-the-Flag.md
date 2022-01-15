@@ -37,7 +37,7 @@ This game will be created in unity using c#. There are a variety of short tutori
 ## Team Members
 * Adam Johnson
 * Peter Seely
-* Nate Roylance (Also little C# experience but fast learner)
+* Nate Roylance
 * Joel Battaglia
 * Joseph Scholl
 
