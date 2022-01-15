@@ -19,10 +19,11 @@ This game will be created in unity using c#. There are a variety of short tutori
 
 ## Progress Phases
 ### Phase 1
-* Learning Unity
-* Simple geometric shape game
-* Simple enemy AI
+* Learning Unity basics
+* Small individual projects
 * Single Map
+* Simple geometric shape game prototype
+* Simple enemy AI
 ### Phase 2
 * Futuristic 3D Models
 * Multiple Maps
@@ -31,9 +32,6 @@ This game will be created in unity using c#. There are a variety of short tutori
 * Lighting
 * Networking/Server/Multiplayer
 * Terrain Generation
-
-
-This is a project that should be relatively simple to get working, but has a lot of room for expansion and creativity. I believe it'll be a lot of fun to work on!
 
 ## Team Members
 * Adam Johnson
