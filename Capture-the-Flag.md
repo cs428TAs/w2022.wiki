@@ -7,6 +7,8 @@ Bases will be protected by turrets and by enemy units. When killed units will re
 
 This game will be created in unity using c#. There are a variety of short tutorials online to teach how to do each of the items below. 
 
+https://github.com/code-a-dragon/CaptureTheFlag
+
 ## Areas of Focus
 
 * Capture the flag rules
