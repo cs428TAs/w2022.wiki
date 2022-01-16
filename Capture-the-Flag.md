@@ -10,8 +10,8 @@ This game will be created in unity using c#. There are a variety of short tutori
 ## Areas of Focus
 
 * Capture the flag rules
-** Re-spawn on death
-** Win after capturing enemy flag and bringing it back to base
+* Re-spawn on death
+* Win after capturing enemy flag and bringing it back to base
 * Basic Enemy AI
 * Basic Inventory
 * Shooting
