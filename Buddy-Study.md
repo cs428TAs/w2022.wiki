@@ -17,6 +17,6 @@ Buddy Study is an idea for a web app that allows students to study flashcards in
 
 ## Developer Group
 - Jason Anderson
-- Signyoung Park
+- Sihnyoung Park
 - Isaac Smith
 - Joseph Paris
