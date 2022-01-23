@@ -2,8 +2,8 @@
 There is an unofficial disc golf course on BYU campus. I'm pretty sure it was made up years ago by members of the BYU Men's and Women's Ultimate teams. Anyway, because it is unofficial, there are no markers indicating where each hole starts or ends, or the par for each hole. I propose we make an app to solve those problems.
 
 ## Links
-[code repo](https://github.com/seveerekaj/byu-disc-golf/tree/main)
-[Here](https://docs.google.com/spreadsheets/d/1ix7LmrL-aoMdsik94CFWLcf2Dvew1MkZbePTryV1OOw/edit?usp=sharing) is a google doc explaining the basic info about each hole
+* [code repo](https://github.com/seveerekaj/byu-disc-golf/tree/main)
+* [Here](https://docs.google.com/spreadsheets/d/1ix7LmrL-aoMdsik94CFWLcf2Dvew1MkZbePTryV1OOw/edit?usp=sharing) is a google doc explaining the basic info about each hole
 
 ## Features
 * Map coordinates and photos to help users find where to start and end each hole
