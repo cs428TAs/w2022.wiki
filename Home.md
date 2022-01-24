@@ -22,7 +22,6 @@ After the deadline for proposals are in, students will put their names on lists 
 
 *#* | Project                                           | # of members
 ----|---------------------------------------------------|----------------------------
-0   | [[Frasgird]]                                      | 3
 4   | [[OTP Chat]]                                      | 4 
 5   | [[Buddy Study]]                                   | 4
 6   | [[Rook]]                                          | 6
