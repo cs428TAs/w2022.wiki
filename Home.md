@@ -22,12 +22,10 @@ After the deadline for proposals are in, students will put their names on lists 
 
 *#* | Project                                           | # of members
 ----|---------------------------------------------------|----------------------------
-4   | [[OTP Chat]]                                      | 4 
 5   | [[Buddy Study]]                                   | 4
 6   | [[Rook]]                                          | 6
-9   | [[Tile Factory (Azul Clone)]]                     | 6.
+9   | [[Tile Factory (Azul Clone)]]                     | 6
 10  | [[BYU Campus Disc Golf]]                          | 6
-11  | [Ride Tracker](https://github.com/cs428TAs/w2022/wiki/Ride-Tracker)                        | 1
 12  | [[Capture the Flag]]                              | 6
 13  | [[Forget Me Not 1]]                               | 5
 14  | [[Forget Me Not 2]]                               | 5
