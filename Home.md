@@ -24,7 +24,7 @@ After the deadline for proposals are in, students will put their names on lists 
 ----|---------------------------------------------------|----------------------------
 5   | [[Buddy Study]]                                   | 4
 6   | [[Rook]]                                          | 6
-9   | [[Tile Factory (Azul Clone)]]                     | 6
+9   | [[Tile Factory (Azul Clone)]]                     | 4
 10  | [[BYU Campus Disc Golf]]                          | 6
 12  | [[Capture the Flag]]                              | 6
 13  | [[Forget Me Not 1]]                               | 5
