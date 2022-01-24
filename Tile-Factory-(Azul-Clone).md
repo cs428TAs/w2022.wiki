@@ -15,10 +15,10 @@ We would build an AWS server (running on Fargate or using Lambda and DynamoDB) t
 
 # Team
 
-- Calvin Fischer
-- Cole Monson
-- Cameron Haar
-- David Roy
+- Calvin Fischer (Chief architect, Backend lead)
+- Cole Monson (UI/UX lead)
+- Cameron Haar (Project Manager)
+- David Roy (Front End Design)
 
 # Ideas
 
