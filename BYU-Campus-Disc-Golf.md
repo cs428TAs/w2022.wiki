@@ -15,7 +15,7 @@ There is an unofficial disc golf course on BYU campus. I'm pretty sure it was ma
 ## Technologies
 We are building a web app using Node and either Angular or React
 
-## Group Members
+## Group Members & Responsibilities
 * Jake Reeves
 * Connor Bunch
 * Matt Edwards
