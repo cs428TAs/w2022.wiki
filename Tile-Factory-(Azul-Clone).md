@@ -20,5 +20,7 @@ We would build an AWS server (running on Fargate or using Lambda and DynamoDB) t
 - Cameron Haar (Project Manager)
 - David Roy (Front End Design)
 
-# Ideas
+# Status Reports
+
+# Deliverables
 
