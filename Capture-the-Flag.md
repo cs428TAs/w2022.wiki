@@ -1,40 +1,42 @@
 # Capture the Flag
-## First Person Shooter Game
+## Tower Defense Game
 
-Simple, futuristic, capture the flag game. The goal is to get the enemy flag and bring it back to base without getting killed. 
+Simple, futuristic, tower defense game. The goal is to get defend your flag from endless swarms of enemy units.
 
-Bases will be protected by turrets and by enemy units. When killed units will re-spawn after a set amount of time.
+Bases will be protected by turrets you construct. When killed units will give money that can be used to purchase upgrades and new towers.
 
 This game will be created in unity using c#. There are a variety of short tutorials online to teach how to do each of the items below. 
 
-https://github.com/code-a-dragon/CaptureTheFlag
+https://github.com/code-a-dragon/Tower-Defense
 
 ## Areas of Focus
 
-* Capture the flag rules
-* Re-spawn on death
-* Win after capturing enemy flag and bringing it back to base
-* Basic Enemy AI
-* Basic Inventory
-* Shooting
-* Taking damage
+* Tower Defense Grid
+* Tower Building Menu
+* Turrets swiveling and shooting
+* Enemies taking damage
+* Start Menu
 
 ## Progress Phases
 ### Phase 1
 * Learning Unity basics
 * Small individual projects
-* Single Map
 * Simple geometric shape game prototype
-* Simple enemy AI
+* Simple enemy AI to go directly toward your base
 ### Phase 2
 * Start menu
 * Futuristic 3D Models
-* Multiple Maps
+* Advanced terrain
 * Advanced enemy AI (different roles)
 ### Phase 3
-* Lighting
+* Lighting/Particle effects
 * Networking/Server/Multiplayer
 * Terrain Generation
+
+##Progress Reports
+
+##Organizational Chart
+
 
 ## Team Members
 * Adam Johnson
