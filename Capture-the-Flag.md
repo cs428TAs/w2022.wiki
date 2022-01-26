@@ -13,7 +13,7 @@ https://github.com/code-a-dragon/Tower-Defense
 
 ## Organizational Chart
 
-
+![](https://github.com/code-a-dragon/Assets/blob/main/Org_Chart.png)
 
 ## Areas of Focus
 
