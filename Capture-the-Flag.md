@@ -33,9 +33,9 @@ https://github.com/code-a-dragon/Tower-Defense
 * Networking/Server/Multiplayer
 * Terrain Generation
 
-##Progress Reports
+## Progress Reports
 
-##Organizational Chart
+## Organizational Chart
 
 
 ## Team Members
