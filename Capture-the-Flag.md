@@ -3,7 +3,9 @@
 
 Simple, futuristic, tower defense game. The goal is to get defend your flag from endless swarms of enemy units.
 
-Bases will be protected by turrets you construct. When killed units will give money that can be used to purchase upgrades and new towers.
+Bases will be protected by turrets you construct. When killed, enemy units will drop money.
+
+Money can buy upgrades or new turrets.
 
 This game will be created in unity using c#. There are a variety of short tutorials online to teach how to do each of the items below. 
 
