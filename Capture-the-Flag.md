@@ -9,6 +9,10 @@ This game will be created in unity using c#. There are a variety of short tutori
 
 https://github.com/code-a-dragon/Tower-Defense
 
+## Progress Reports
+
+## Organizational Chart
+
 ## Areas of Focus
 
 * Tower Defense Grid
@@ -32,11 +36,6 @@ https://github.com/code-a-dragon/Tower-Defense
 * Lighting/Particle effects
 * Networking/Server/Multiplayer
 * Terrain Generation
-
-## Progress Reports
-
-## Organizational Chart
-
 
 ## Team Members
 * Adam Johnson
