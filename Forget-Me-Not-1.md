@@ -8,7 +8,7 @@ The app has opportunities for more features, like tracking birthdays, anniversar
 
 # Team Orgaization
 
-
+[[/images/forget-me-not1/Team_org_chart.jpg|alt=TeamOrg]]
 
 # Team Members
 - Gary Crye
