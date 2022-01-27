@@ -50,3 +50,23 @@ Back-end Developer (Adara Christensen, Josh Taylor, Kyle Rogers, Mackay Chandler
 - Communicates with the project manager and lead developer about any problems with the code
 
 # Status Reports
+
+Status Report 1: <URL Goes Here>
+
+Status Report 2: <URL Goes Here>
+
+Status Report 3: <URL Goes Here>
+
+Status Report 4: <URL Goes Here>
+
+Status Report 5: <URL Goes Here>
+
+Status Report 6: <URL Goes Here>
+
+Status Report 7: <URL Goes Here>
+
+Status Report 8: <URL Goes Here>
+
+Status Report 9: <URL Goes Here>
+
+Status Report 10: <URL Goes Here>
