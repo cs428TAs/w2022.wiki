@@ -36,4 +36,6 @@ The goal of this project would be to implement a website that would manage this 
 
 ### Questions: 
 
-- Question 1
+- Overview for the project 
+- Is there any work or repository made for this project? 
+- Have you decided on any MVP features/Project structure?
