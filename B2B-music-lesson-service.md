@@ -29,8 +29,8 @@ The goal of this project would be to implement a website that would manage this 
 
 - Connor Jensen 
 - Ryan Hill
-- Jaeyoung Park
-- Ammon Warnick
+- Jaeyoung Park - [@andhim](https://github.com/andhim)
+- Ammon Warnick - [@AmmonWarnick](https://github.com/AmmonWarnick)
 - Ricardo Leite - [@ricardo-ljr](https://github.com/ricardo-ljr)
 - Camila Ngo
 
