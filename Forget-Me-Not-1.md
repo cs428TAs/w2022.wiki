@@ -6,6 +6,13 @@ The basic premise of this app is that it helps avoid these months or years of ac
 
 The app has opportunities for more features, like tracking birthdays, anniversaries, etc., but I believe in starting small and building up from there.
 
+# Team Members
+- Gary Crye
+- Adara Park
+- Joshua Taylor
+- Kyle Rogers
+- Mackay Chandler
+
 # Team Orgaization
 
 [[/images/forget-me-not1/Team_org_chart.jpg|alt=TeamOrg]]
@@ -42,9 +49,4 @@ Back-end Developer (Adara Christensen, Josh Taylor, Kyle Rogers, Mackay Chandler
 - Responsible for writing code to connect the front-end and database
 - Communicates with the project manager and lead developer about any problems with the code
 
-# Team Members
-- Gary Crye
-- Adara Park
-- Joshua Taylor
-- Kyle Rogers
-- Mackay Chandler
+# Status Reports
