@@ -2,6 +2,10 @@
 
 A website to manage a service
 
+## Org Chart
+
+![org-chart](https://ricardopdffiles.s3.us-west-1.amazonaws.com/Blank+diagram.png)
+
 ## 🚀 Technologies
 
 - [Reactjs](https://reactjs.org/)
@@ -30,6 +34,3 @@ The goal of this project would be to implement a website that would manage this 
 - Ricardo Leite - [@ricardo-ljr](https://github.com/ricardo-ljr)
 - Camila Ngo
 
-## Org Chart
-
-![org-chart](https://ricardopdffiles.s3.us-west-1.amazonaws.com/Blank+diagram.png)
