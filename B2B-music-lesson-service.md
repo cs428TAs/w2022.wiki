@@ -34,3 +34,6 @@ The goal of this project would be to implement a website that would manage this 
 - Ricardo Leite - [@ricardo-ljr](https://github.com/ricardo-ljr)
 - Camila Ngo
 
+### Questions: 
+
+- Question 1
