@@ -5,6 +5,20 @@ The basic premise of this app is that it helps avoid these months or years of ac
 
 The app has opportunities for more features, like tracking birthdays, anniversaries, etc., but I believe in starting small and building up from there.
 
+# Team Members
+Ryan King (Chief Architect)
+
+Connor Mattson (Project Manager)
+
+Ben Millett (QA Engineer)
+
+Parker Nichols (Backend Developer)
+
+Taeho Kim (UI/UX Developer)
+
+# Deliverables
+[Org Chart](https://drive.google.com/file/d/1v6DotF1ZMhPqlxSeJTZla1_8sgqTolEh/view?usp=sharing)
+
 # Approach
 We're going to build a mobile app (likely using Flutter) that has the following features:
 * User can see a list of people they want to be reminded to talk to
@@ -19,13 +33,3 @@ Ideally, it will also include some of the following features as well, though the
 * Cloud-based storage
 * Companion web application
 
-# Team Members
-Ryan King
-
-Ben Millett
-
-Connor Mattson
-
-Parker Nichols
-
-Taeho Kim
