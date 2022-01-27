@@ -9,10 +9,38 @@ The app has opportunities for more features, like tracking birthdays, anniversar
 # Team Orgaization
 
 [[/images/forget-me-not1/Team_org_chart.jpg|alt=TeamOrg]]
-- Chief Architect
-- Project Manager
-- Lead Developer
-- Developer
+
+
+Chief Architect (Gary Crye)
+- Final approval on pull requests and design decisions
+- Communicates directly with both teams
+- Communicates which features to implement in the application
+
+Project Manager (Kyle Rogers)
+- Verifies everything has been logged in the status report by Saturday at Noon
+- Resposible to communicate with the team architect about the priorities of each feature
+- Communicates with the Lead Developers to verify the Quality Assurance of the code per feature
+
+Front-end Lead Developer/QA (Mackay Chandler)
+- Checks the quality of code and verifies that it is production ready
+- Reviews the design and communicates with the chief architect to verify any changes
+- Responsible for writing the code for each feature on the front-end 
+
+Front-end Developer (Kyle Rogers, Josh Taylor, Adara Christensen)
+- Responsible for writing the code for each feature on the front-end
+- Responsible for design changes to better match the application
+- Communicates with the project manager and lead developer about any problems with the code
+- Expected to divide labor between themselves and ask teammates for help
+
+Back-end Lead Developer/QA (Gary Crye)
+- Checks the quality of code and verifies that it is production ready
+- Verifies the database is set up and working correctly
+- Coordinates with front-end team the availabilty of the API
+
+Back-end Developer (Adara Christensen, Josh Taylor, Kyle Rogers, Mackay Chandler)
+- Expected to divide labor between themselves and ask teammates for help
+- Responsible for writing code to connect the front-end and database
+- Communicates with the project manager and lead developer about any problems with the code
 
 # Team Members
 - Gary Crye
