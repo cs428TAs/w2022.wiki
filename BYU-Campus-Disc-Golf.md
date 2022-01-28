@@ -20,7 +20,11 @@ We are building a web app using Node and either Angular or React
 * Connor Bunch
 * Matt Edwards
 * Rebecca Ashcraft
-* Stephen Hales
+* Stephen Hales (Front End Developer)
+    * develop front end code based on the UX designer and Architect designs
+    * Communicates with QA to coordinate testing
+    * Provide input on how the application looks and functions
+
 * Will Hainsworth (Project Manager)
     * Help direct team members to necessary tasks
     * Keep track of overall progress and team member contributions
