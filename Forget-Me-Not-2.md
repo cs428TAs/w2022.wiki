@@ -6,15 +6,32 @@ The basic premise of this app is that it helps avoid these months or years of ac
 The app has opportunities for more features, like tracking birthdays, anniversaries, etc., but I believe in starting small and building up from there.
 
 # Team Members
-Ryan King (Chief Architect)
-
 Connor Mattson (Project Manager)
+* Manage communication between all team members
+* Maintain project schedule and help team members be aware of upcoming milestones
+* Cover logistical issues (Status reports including billable hours, minutes during meetings, scheduling rooms for team meetings, etc)
+* Assist in development when needed
+
+Ryan King (Chief Architect)
+* Design interfaces for data exchange 
+* Communicate with and instruct all team members on matters regarding code or design
+* Final say with design issues
+* Assist in development when needed
 
 Ben Millett (QA Engineer)
+* Ensure product quality through unit testing of the code as well as user testing
+* Assist in the development of backend/frontend as designated by Architect
 
-Parker Nichols (Backend Developer)
+Parker Nichols (Backend Engineer)
+* Implement backend and business logic as designed by Architect
+* Develop implementations for backend architecture to transfer data efficiently
+* Integrate Push Notifications into application
+* Assist in Frontend development if needed 
 
 Taeho Kim (UI/UX Developer)
+* Write front-end code, focusing on the interaction that the end user will have with the app
+* Populate backend-provided data into the frontend
+* Assist in Backend development if needed
 
 # Status Reports
 [Report 1](https://docs.google.com/spreadsheets/d/106TkKuA-b9lHU6u6lhAAdajFhj4P1c5TbcEbGWCJAzc/edit?usp=sharing)
