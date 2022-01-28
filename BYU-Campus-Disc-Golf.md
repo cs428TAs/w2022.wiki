@@ -14,10 +14,13 @@ There is an unofficial disc golf course on BYU campus. I'm pretty sure it was ma
 * Any other interesting features you can think of
 
 ## Technologies
-We are building a web app using Node and either Angular or React
+We are building a web app using Node and Angular
 
-## Group Members & Responsibilities
-* Jake Reeves
+## Group Members, Roles & Responsibilities
+* Jake Reeves (Chief Architect)
+    * Make high-level design decisions and understand how each piece of the project fits together
+    * Review PR's
+    * Assist team members with their responsibilities as necessary
 * Connor Bunch
 * Matt Edwards
 * Rebecca Ashcraft
