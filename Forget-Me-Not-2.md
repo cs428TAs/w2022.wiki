@@ -16,6 +16,9 @@ Parker Nichols (Backend Developer)
 
 Taeho Kim (UI/UX Developer)
 
+# Status Reports
+[Report 1](https://docs.google.com/spreadsheets/d/106TkKuA-b9lHU6u6lhAAdajFhj4P1c5TbcEbGWCJAzc/edit?usp=sharing)
+
 # Deliverables
 [Org Chart](https://drive.google.com/file/d/1v6DotF1ZMhPqlxSeJTZla1_8sgqTolEh/view?usp=sharing)
 
