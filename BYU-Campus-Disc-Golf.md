@@ -3,7 +3,8 @@ There is an unofficial disc golf course on BYU campus. I'm pretty sure it was ma
 
 ## Links
 * [code repo](https://github.com/seveerekaj/byu-disc-golf/tree/main)
-* [Here](https://docs.google.com/spreadsheets/d/1ix7LmrL-aoMdsik94CFWLcf2Dvew1MkZbePTryV1OOw/edit?usp=sharing) is a google doc explaining the basic info about each hole
+* [google drive folder](https://drive.google.com/drive/folders/1gPifuYE6FNO0p2EX971FL18Vp3tq8upu?usp=sharing)
+* [org chart](https://drive.google.com/file/d/1e23z7txcDPZXkaCHEF0amDC91AEc0W7-/view?usp=sharing)
 
 ## Features
 * Map coordinates and photos to help users find where to start and end each hole
@@ -29,7 +30,3 @@ We are building a web app using Node and either Angular or React
     * Help direct team members to necessary tasks
     * Keep track of overall progress and team member contributions
     * Help in other areas when needed
-
-
-## Org chart
-https://drive.google.com/file/d/1e23z7txcDPZXkaCHEF0amDC91AEc0W7-/view?usp=sharing
