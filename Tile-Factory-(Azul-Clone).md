@@ -24,3 +24,4 @@ We would build an AWS server (running on Fargate or using Lambda and DynamoDB) t
 
 # Deliverables
 
+- (Link to Org chart) + [Roles/Responsibilities Doc](https://docs.google.com/document/d/e/2PACX-1vQoWiCT95MgiV0N2LeLuwVgMi6qkz9K5Ss23AXqhNTpSBBkagV1k0nYpatZqqiXi858b1vwFeBn8CGf/pub)
