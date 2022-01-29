@@ -22,7 +22,10 @@ We are building a web app using Node and Angular
     * Review PR's
     * Assist team members with their responsibilities as necessary
 * Connor Bunch
-* Matt Edwards
+* Matt Edwards (Frontend Architect)
+   * Architect the fronted and determine which technologies to use
+   * Conduct code reviews to help developers better create quality code
+   * Assist other Architects in the coordination of deployment and local development
 * Rebecca Ashcraft
 * Stephen Hales (Front End Developer)
     * Develop front end code based on the UX designer and Architect designs
