@@ -13,6 +13,10 @@ https://github.com/code-a-dragon/Tower-Defense
 
 ## Progress Reports
 
+![Progress Report 1](https://github.com/code-a-dragon/Assets/blob/main/Screen%20Shot%202022-01-29%20at%2011.59.58%20AM.png)
+
+https://github.com/code-a-dragon/Assets/blob/main/CS428-weekly-status-report1.xlsx
+
 ## Organizational Chart
 
 ![](https://github.com/code-a-dragon/Assets/blob/main/Org_Chart.png)
