@@ -22,11 +22,11 @@ After the deadline for proposals are in, students will put their names on lists 
 
 *#* | Project                                           | # of members
 ----|---------------------------------------------------|----------------------------
-5   | [[Buddy Study]]                                   | 4
-6   | [[Rook]]                                          | 6
-9   | [[Tile Factory (Azul Clone)]]                     | 4
-10  | [[BYU Campus Disc Golf]]                          | 6
-12  | [[Capture the Flag]]                              | 5
-13  | [[Forget Me Not 1]]                               | 5
-14  | [[Forget Me Not 2]]                               | 5
-14  | [[B2B music lesson service]]                      | 4
+1   | [[Buddy Study]]                                   | 4
+2   | [[Rook]]                                          | 6
+3   | [[Tile Factory (Azul Clone)]]                     | 4
+4   | [[BYU Campus Disc Golf]]                          | 6
+5   | [[Capture the Flag]]                              | 5
+6   | [[Forget Me Not 1]]                               | 5
+7   | [[Forget Me Not 2]]                               | 5
+8  | [[B2B music lesson service]]                      | 4
