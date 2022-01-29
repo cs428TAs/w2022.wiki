@@ -20,3 +20,6 @@ Buddy Study is an idea for a web app that allows students to study flashcards in
 - Sihnyoung Park
 - Isaac Smith
 - Joseph Paris
+
+## Org Chart
+![There should be an org chart here... if you're not seeing it, hi! ](https://github.com/janderson4671/buddy-study/blob/main/design/OrgChart.png?raw=true)
