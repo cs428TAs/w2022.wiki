@@ -51,7 +51,7 @@ Back-end Developer (Adara Christensen, Josh Taylor, Kyle Rogers, Mackay Chandler
 
 # Status Reports
 
-Status Report 1: <URL Goes Here>
+Status Report 1: <https://docs.google.com/spreadsheets/d/1__3ia9xwHmzaYSXZal5Lr5LlgIdOai46BRUbn_BDoSo/edit#gid=769826886>
 
 Status Report 2: <URL Goes Here>
 
