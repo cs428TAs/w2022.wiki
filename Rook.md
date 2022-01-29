@@ -11,3 +11,5 @@ I would propose making a game of Rook that can be multiplayer. This would likely
 * Avery Bates
 * Grant Windsor
 * Benjamin Jacobs
+
+[Organization Chart](https://github.com/ttocsneb/Rook/raw/wikifiles/Blank%20diagram.png)
