@@ -30,6 +30,8 @@ We are building a web app using Node and Angular
    * Conduct code reviews to help developers better create quality code
    * Assist other Architects in the coordination of deployment and local development
 * Rebecca Ashcraft
+    * UI/UX Engineer
+    * Usability Tester
 * Stephen Hales (Front End Developer)
     * Develop front end code based on the UX designer and Architect designs
     * Communicates with QA to coordinate testing
