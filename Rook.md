@@ -12,7 +12,7 @@ I would propose making a game of Rook that can be multiplayer. This would likely
 * Grant Windsor
 * Benjamin Jacobs
 
-[Organization Chart](https://github.com/ttocsneb/Rook/raw/wikifiles/Blank%20diagram.png)
+![Organization Chart](https://github.com/ttocsneb/Rook/raw/wikifiles/Blank%20diagram.png)
 
 ## Progress Reports
 [1-29-22](https://github.com/ttocsneb/Rook/blob/wikifiles/Rook%20Progress%20Report%201-29-22.xlsx)
