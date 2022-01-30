@@ -21,7 +21,10 @@ We are building a web app using Node and Angular
     * Make high-level design decisions and understand how each piece of the project fits together
     * Review PR's
     * Assist team members with their responsibilities as necessary
-* Connor Bunch
+* Connor Bunch (Backend Architect) (Node Lord)
+    * Deploy and Host Website, Set up DNS, etc.
+    * Set up back end, ensure all frontend assets are correctly served
+    * Database Admin (If Project Scope Expands)
 * Matt Edwards (Frontend Architect)
    * Architect the fronted and determine which technologies to use
    * Conduct code reviews to help developers better create quality code
