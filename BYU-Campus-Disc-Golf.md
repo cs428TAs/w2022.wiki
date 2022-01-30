@@ -5,6 +5,7 @@ There is an unofficial disc golf course on BYU campus. I'm pretty sure it was ma
 * [code repo](https://github.com/seveerekaj/byu-disc-golf/tree/main)
 * [google drive folder](https://drive.google.com/drive/folders/1gPifuYE6FNO0p2EX971FL18Vp3tq8upu?usp=sharing)
 * [org chart](https://drive.google.com/file/d/1e23z7txcDPZXkaCHEF0amDC91AEc0W7-/view?usp=sharing)
+* [status reports](https://docs.google.com/spreadsheets/d/17Yie51vWFODvyZIAHBdH6iJaqGrJTMy0Kkhpg3H0ZGE/edit#gid=0)
 
 ## Features
 * Map coordinates and photos to help users find where to start and end each hole
