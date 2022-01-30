@@ -23,8 +23,6 @@ We would build an AWS server (running on Fargate or using Lambda and DynamoDB) t
 # Status Reports
 - [Jan 29](https://docs.google.com/spreadsheets/d/e/2PACX-1vQFyhoppIU8DKgH5AUfKcgU2Kuak_4sNpZmLkXEsKosLWA_2zd7da6YMrNhvWTlqvRzEyEowQOAjqQ4/pubhtml?gid=0&single=true)
 
-- [Feb 5](https://docs.google.com/spreadsheets/d/e/2PACX-1vQFyhoppIU8DKgH5AUfKcgU2Kuak_4sNpZmLkXEsKosLWA_2zd7da6YMrNhvWTlqvRzEyEowQOAjqQ4/pubhtml?gid=795975718&single=true)
-
 # Deliverables
 
 - (Link to Org chart) + [Roles/Responsibilities Doc](https://docs.google.com/document/d/e/2PACX-1vQoWiCT95MgiV0N2LeLuwVgMi6qkz9K5Ss23AXqhNTpSBBkagV1k0nYpatZqqiXi858b1vwFeBn8CGf/pub)
