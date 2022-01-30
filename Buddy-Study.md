@@ -23,3 +23,6 @@ Buddy Study is an idea for a web app that allows students to study flashcards in
 
 ## Org Chart
 ![There should be an org chart here... if you're not seeing it, hi! ](https://github.com/janderson4671/buddy-study/blob/main/design/OrgChart.png?raw=true)
+
+## Status Reports
+[Status Report 1/29/2022](https://docs.google.com/spreadsheets/d/17Yie51vWFODvyZIAHBdH6iJaqGrJTMy0Kkhpg3H0ZGE/edit#gid=0)
