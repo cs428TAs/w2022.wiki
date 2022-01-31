@@ -25,7 +25,7 @@ Thus, the proposed solution is to provide a service where a business can pay to 
 
 The goal of this project would be to implement a website that would manage this exchange
 
-## Interested people:
+## Team:
 
 - Connor Jensen 
 - Ryan Hill
@@ -39,6 +39,31 @@ The goal of this project would be to implement a website that would manage this 
 - Overview for the project 
 - Is there any work or repository made for this project? 
 - Have you decided on any MVP features/Project structure?
+
+## 📝 Project Requirements
+
+<details>
+<summary>MVP Requirements</summary>
+<br>
+<ul>
+  <li>First Requirement</li>
+  <li>Second Requirement</li>
+  <li>Third Requirement</li>
+  <li>Fourth Requirement</li>
+</ul>
+</details>
+
+<details>
+<summary>Stretch Goals</summary>
+<br>
+<ul>
+  <li>First Goal</li>
+  <li>Second Goal</li>
+  <li>Third Goal</li>
+  <li>Fourth Goal</li>
+</ul>
+</details>
+
 
 ## Status Reports
 
