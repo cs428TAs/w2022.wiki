@@ -25,7 +25,7 @@ Thus, the proposed solution is to provide a service where a business can pay to 
 
 The goal of this project would be to implement a website that would manage this exchange
 
-## Team:
+## 🏆 Team:
 
 - Connor Jensen 
 - Ryan Hill
@@ -34,7 +34,7 @@ The goal of this project would be to implement a website that would manage this 
 - Ricardo Leite - [@ricardo-ljr](https://github.com/ricardo-ljr)
 - Camila Ngo - [@camyngo](https://github.com/camyngo)
 
-## Questions: 
+## ❓ Questions: 
 
 - Overview for the project 
 - Is there any work or repository made for this project? 
@@ -65,6 +65,6 @@ The goal of this project would be to implement a website that would manage this 
 </details>
 
 
-## Status Reports
+## 📝 Status Reports
 
 - [Jan 29th 2022](https://docs.google.com/spreadsheets/d/1fsHN4l0UWFoeb2Em0xSPf904F7K0qeGF/edit?usp=sharing&ouid=100714766740796272282&rtpof=true&sd=true)
