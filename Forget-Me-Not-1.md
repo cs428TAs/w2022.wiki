@@ -13,7 +13,7 @@ The app has opportunities for more features, like tracking birthdays, anniversar
 - Kyle Rogers
 - Mackay Chandler
 
-# Team Orgaization
+# Team Organization
 
 [[/images/forget-me-not1/Team_org_chart.jpg|alt=TeamOrg]]
 
@@ -25,7 +25,7 @@ Chief Architect (Gary Crye)
 
 Project Manager (Kyle Rogers)
 - Verifies everything has been logged in the status report by Saturday at Noon
-- Resposible to communicate with the team architect about the priorities of each feature
+- Responsible to communicate with the team architect about the priorities of each feature
 - Communicates with the Lead Developers to verify the Quality Assurance of the code per feature
 
 Front-end Lead Developer/QA (Mackay Chandler)
@@ -42,7 +42,7 @@ Front-end Developer (Kyle Rogers, Josh Taylor, Adara Christensen)
 Back-end Lead Developer/QA (Gary Crye)
 - Checks the quality of code and verifies that it is production ready
 - Verifies the database is set up and working correctly
-- Coordinates with front-end team the availabilty of the API
+- Coordinates with front-end team the availability of the API
 
 Back-end Developer (Adara Christensen, Josh Taylor, Kyle Rogers, Mackay Chandler)
 - Expected to divide labor between themselves and ask teammates for help
