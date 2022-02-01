@@ -49,6 +49,10 @@ Back-end Developer (Adara Christensen, Josh Taylor, Kyle Rogers, Mackay Chandler
 - Responsible for writing code to connect the front-end and database
 - Communicates with the project manager and lead developer about any problems with the code
 
+#Deliverables
+- Requirments: [Requirements](https://docs.google.com/document/d/1a2CD767nEv0hqfAI-cgB77XU2CZWpvu7xkcYtIFNK9E/edit?usp=sharing)
+
+
 # Status Reports
 
 [Status Report 1](https://docs.google.com/spreadsheets/d/1__3ia9xwHmzaYSXZal5Lr5LlgIdOai46BRUbn_BDoSo/edit#gid=769826886)
