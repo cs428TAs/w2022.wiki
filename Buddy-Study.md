@@ -25,7 +25,7 @@ Buddy Study is an idea for a web app that allows students to study flashcards in
 ![There should be an org chart here... if you're not seeing it, hi! ](https://github.com/janderson4671/buddy-study/blob/main/design/OrgChart.png?raw=true)
 
 ## Project Requirements
-(https://docs.google.com/document/d/1HUopWJruvs1DPabTWzj4rJ4afh4biKepropDS11Dr2w/edit?usp=sharing)
+[Buddy Study Requirements](https://docs.google.com/document/d/1HUopWJruvs1DPabTWzj4rJ4afh4biKepropDS11Dr2w/edit?usp=sharing)
 
 ## Status Reports
 [Status Report 1/29/2022](https://docs.google.com/spreadsheets/d/17Yie51vWFODvyZIAHBdH6iJaqGrJTMy0Kkhpg3H0ZGE/edit#gid=0)
