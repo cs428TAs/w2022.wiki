@@ -43,7 +43,7 @@ The goal of this project would be to implement a website that would manage this 
 ## 📝 Project Requirements
 
 <details>
-<summary>MVP Requirements</summary>
+<summary>Prototype Demo Requirements</summary>
 <br>
 <ul>
   <li>First Requirement</li>
@@ -54,7 +54,18 @@ The goal of this project would be to implement a website that would manage this 
 </details>
 
 <details>
-<summary>Stretch Goals</summary>
+<summary>Work-In-Progress Demo Requirements</summary>
+<br>
+<ul>
+  <li>First Goal</li>
+  <li>Second Goal</li>
+  <li>Third Goal</li>
+  <li>Fourth Goal</li>
+</ul>
+</details>
+
+<details>
+<summary>Final Demo Requirements</summary>
 <br>
 <ul>
   <li>First Goal</li>
