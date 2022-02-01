@@ -6,6 +6,13 @@ The basic premise of this app is that it helps avoid these months or years of ac
 
 The app has opportunities for more features, like tracking birthdays, anniversaries, etc., but I believe in starting small and building up from there.
 
+# Deliverables
+[Requirements](https://docs.google.com/document/d/1-21ORXxFqKQPEZ27wb9XFdWEZOi4NJ8vtkV9MlgFmOo/edit?usp=sharing)
+
+# Status Reports
+
+[Status Report 1](https://docs.google.com/spreadsheets/d/1__3ia9xwHmzaYSXZal5Lr5LlgIdOai46BRUbn_BDoSo/edit#gid=769826886)
+
 # Team Members
 - Gary Crye
 - Adara Park
@@ -48,11 +55,3 @@ Back-end Developer (Adara Christensen, Josh Taylor, Kyle Rogers, Mackay Chandler
 - Expected to divide labor between themselves and ask teammates for help
 - Responsible for writing code to connect the front-end and database
 - Communicates with the project manager and lead developer about any problems with the code
-
-# Deliverables
-[Requirements](https://docs.google.com/document/d/1-21ORXxFqKQPEZ27wb9XFdWEZOi4NJ8vtkV9MlgFmOo/edit?usp=sharing)
-
-
-# Status Reports
-
-[Status Report 1](https://docs.google.com/spreadsheets/d/1__3ia9xwHmzaYSXZal5Lr5LlgIdOai46BRUbn_BDoSo/edit#gid=769826886)
