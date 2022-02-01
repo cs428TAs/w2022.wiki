@@ -50,7 +50,7 @@ Back-end Developer (Adara Christensen, Josh Taylor, Kyle Rogers, Mackay Chandler
 - Communicates with the project manager and lead developer about any problems with the code
 
 # Deliverables
-[Requirements](https://docs.google.com/document/d/1a2CD767nEv0hqfAI-cgB77XU2CZWpvu7xkcYtIFNK9E/edit?usp=sharing)
+[Requirements](https://docs.google.com/document/d/1-21ORXxFqKQPEZ27wb9XFdWEZOi4NJ8vtkV9MlgFmOo/edit?usp=sharing)
 
 
 # Status Reports
