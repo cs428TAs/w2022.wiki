@@ -79,3 +79,4 @@ The goal of this project would be to implement a website that would manage this 
 ## 📝 Status Reports
 
 - [Jan 29th 2022](https://docs.google.com/spreadsheets/d/1fsHN4l0UWFoeb2Em0xSPf904F7K0qeGF/edit?usp=sharing&ouid=100714766740796272282&rtpof=true&sd=true)
+- [Feb 5th 2022](https://docs.google.com/spreadsheets/d/1pUvDcEEe41o_4Ptkwsrv6EIenlTDeUcA/edit#gid=1350163434)
