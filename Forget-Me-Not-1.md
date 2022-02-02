@@ -7,7 +7,7 @@ The basic premise of this app is that it helps avoid these months or years of ac
 The app has opportunities for more features, like tracking birthdays, anniversaries, etc., but I believe in starting small and building up from there.
 
 # Deliverables
-[Requirements](https://docs.google.com/document/d/1-21ORXxFqKQPEZ27wb9XFdWEZOi4NJ8vtkV9MlgFmOo/edit?usp=sharing) (Work in Progress)
+[Requirements](https://docs.google.com/document/d/1-21ORXxFqKQPEZ27wb9XFdWEZOi4NJ8vtkV9MlgFmOo/edit?usp=sharing)
 
 # Status Reports
 
