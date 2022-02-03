@@ -38,6 +38,7 @@ Taeho Kim (UI/UX Developer)
 
 # Deliverables
 [Org Chart](https://drive.google.com/file/d/1v6DotF1ZMhPqlxSeJTZla1_8sgqTolEh/view?usp=sharing)
+[Requirements](https://docs.google.com/document/d/1v6zCKoiFGT2ziqziLRcMUkUwVNHEk2t1y4KsFY2RLJY/edit?usp=sharing)
 
 # Approach
 We're going to build a mobile app (likely using Flutter) that has the following features:
