@@ -1,4 +1,4 @@
-# B2B Music Lesson Service
+## Music Lesson Service
 
 A website to manage a service
 
