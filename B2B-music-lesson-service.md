@@ -43,6 +43,17 @@ The goal of this project would be to implement a website that would manage this 
 ## 📝 Project Requirements
 
 <details>
+<summary>Core Requirements</summary>
+<br>
+<ul>
+  <li>First Requirement</li>
+  <li>Second Requirement</li>
+  <li>Third Requirement</li>
+  <li>Fourth Requirement</li>
+</ul>
+</details>
+
+<details>
 <summary>Prototype Demo Requirements</summary>
 <br>
 <ul>
