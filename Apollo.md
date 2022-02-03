@@ -1,6 +1,6 @@
 ## Music Lesson Service
 
-A website to manage a service
+A website to help people of all age practice their music skills by bringing interactive flashcards to the lessons! 
 
 ## Org Chart
 
