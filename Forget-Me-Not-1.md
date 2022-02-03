@@ -13,7 +13,7 @@ The app has opportunities for more features, like tracking birthdays, anniversar
 
 [Status Report 1](https://docs.google.com/spreadsheets/d/1__3ia9xwHmzaYSXZal5Lr5LlgIdOai46BRUbn_BDoSo/edit#gid=769826886)
 
-[Status Report 2](https://drive.google.com/drive/folders/1WoA4tJa6fx15IXWHgQqg_tAHPESLdzDF?usp=sharing)
+[Status Report 2](https://docs.google.com/spreadsheets/d/19NBDDfUAwced0Ul3UH7bJbvopfQL-jJylydC_qUrw38/edit?usp=sharing)
 
 # Team Members
 - Gary Crye
