@@ -46,10 +46,9 @@ The goal of this project would be to implement a website that would manage this 
 <summary>Core Requirements</summary>
 <br>
 <ul>
-  <li>First Requirement</li>
-  <li>Second Requirement</li>
-  <li>Third Requirement</li>
-  <li>Fourth Requirement</li>
+  <li>Sign Up Page/Login Page (Student and Teacher)</li>
+  <li>Page with flashcard for students</li>
+  <li>Dashboard for teachers to keep track of students progress</li>
 </ul>
 </details>
 
@@ -57,10 +56,7 @@ The goal of this project would be to implement a website that would manage this 
 <summary>Prototype Demo Requirements</summary>
 <br>
 <ul>
-  <li>First Requirement</li>
-  <li>Second Requirement</li>
-  <li>Third Requirement</li>
-  <li>Fourth Requirement</li>
+  <li>Student logs in, and sees a page of flashcards</li>
 </ul>
 </details>
 
@@ -68,10 +64,7 @@ The goal of this project would be to implement a website that would manage this 
 <summary>Work-In-Progress Demo Requirements</summary>
 <br>
 <ul>
-  <li>First Goal</li>
-  <li>Second Goal</li>
-  <li>Third Goal</li>
-  <li>Fourth Goal</li>
+  <li>Create dashboards for teachers to keep track of students progress</li>
 </ul>
 </details>
 
@@ -79,10 +72,7 @@ The goal of this project would be to implement a website that would manage this 
 <summary>Final Demo Requirements</summary>
 <br>
 <ul>
-  <li>First Goal</li>
-  <li>Second Goal</li>
-  <li>Third Goal</li>
-  <li>Fourth Goal</li>
+  <li>Student can log in, take flashcard test, get a score, and teacher gets score reported in dashboard.</li>
 </ul>
 </details>
 
