@@ -29,4 +29,4 @@ After the deadline for proposals are in, students will put their names on lists 
 5   | [[Capture the Flag]]                              | 5
 6   | [[Forget Me Not 1]]                               | 5
 7   | [[Forget Me Not 2]]                               | 5
-8  | [[B2B music lesson service]]                      | 4
+8  | [B2B music lesson service](https://github.com/cs428TAs/w2022/wiki/Apollo)                      | 4
