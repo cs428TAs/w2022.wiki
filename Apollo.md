@@ -13,6 +13,11 @@ A website to help people of all age practice their music skills by bringing inte
 - [ExpressJS](https://expressjs.com/en/starter/installing.html)
 - [MongoDB](https://www.mongodb.com/)
 
+## Github Repos
+
+- [Frontend](https://github.com/B2B-Music-Lesson/Frontend)
+- [Backend](https://github.com/B2B-Music-Lesson/Backend)
+
 ## 🧑‍💻 Project Description
 
 This service is the solution to a combination of three problems/factors
