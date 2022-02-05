@@ -21,6 +21,9 @@ https://github.com/code-a-dragon/Tower-Defense
 
 ![](https://github.com/code-a-dragon/Assets/blob/main/Org_Chart.png)
 
+## Requirements Doc
+https://docs.google.com/document/d/1tlVtOnzzm_Etr4X3jd8AvcsWA4ytS-aIDGfG4rAy33M/edit
+
 ## Areas of Focus
 
 * Tower Defense Grid
