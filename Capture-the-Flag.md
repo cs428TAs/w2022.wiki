@@ -11,11 +11,11 @@ This game will be created in unity using c#. There are a variety of short tutori
 
 https://github.com/code-a-dragon/Tower-Defense
 
-## Progress Reports
-
-![Progress Report 1](https://github.com/code-a-dragon/Assets/blob/main/Screen%20Shot%202022-01-29%20at%2011.59.58%20AM.png)
+## Status Reports
 
 [Status Report 1 Excel File](https://github.com/code-a-dragon/Assets/blob/main/CS428-weekly-status-report1.xlsx)
+
+[Status Report 2 Excel File](https://github.com/code-a-dragon/Assets/blob/main/CS428-weekly-status-report2.xlsx)
 
 ## Organizational Chart
 
