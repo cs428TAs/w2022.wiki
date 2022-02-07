@@ -1,4 +1,4 @@
-## Music Lesson Service
+## B2B Music Lesson Service
 
 A website to help people of all age practice their music skills by bringing interactive flashcards to the lessons! 
 
@@ -49,12 +49,18 @@ The goal of this project would be to implement a website that would manage this 
 
 <details>
 <summary>Core Requirements</summary>
-<br>
-<ul>
-  <li>Sign Up Page/Login Page (Student and Teacher)</li>
-  <li>Page with flashcard for students</li>
-  <li>Dashboard for teachers to keep track of students progress</li>
+</br>
+<dl>
+<dt>Front End</dt>
+  <dd>Sign Up Page/Login Page (Student and Teacher)</dd>
+  <dd>Page with flashcard for students</dd>
+  <dd>Dashboard for teachers to keep track of students progress</dd>
+</br>
+<dt>Back End</dt>
+  <dd>Handle API calls to sign up/login and complete flashcards</dd>
+  <dd>Database to store students, teachers and flashcards</dd>
 </ul>
+</dl>
 </details>
 
 <details>
