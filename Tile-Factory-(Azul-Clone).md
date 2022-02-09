@@ -29,3 +29,4 @@ We would build an AWS server (running on Fargate or using Lambda and DynamoDB) t
 
 - [Org chart](https://drive.google.com/file/d/1oF-6Rg9x7qIHJ_jWzxS4sYEM4a-JfjZs/view?usp=sharing) + [Roles/Responsibilities Doc](https://docs.google.com/document/d/e/2PACX-1vQoWiCT95MgiV0N2LeLuwVgMi6qkz9K5Ss23AXqhNTpSBBkagV1k0nYpatZqqiXi858b1vwFeBn8CGf/pub)
 - [Requirements Doc](https://docs.google.com/document/d/e/2PACX-1vQ1b8YbQxe5L-0KN0w7YgLB3OAhtL1LEjPP4DCul_tOOFdrpZpo_5s6qHsv0HHewP3nfJs3-8mCQ2se/pub)
+- [Pert Chart](https://drive.google.com/file/d/1KLaKU9zAtgsbSrCdaOPMmhSFMFuYqiCz/view?usp=sharing) + [Gantt Chart](https://drive.google.com/file/d/1vBo-So0k56J1rFOvulCVN5WVkM6Sk-PO/view?usp=sharing)
