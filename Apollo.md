@@ -88,6 +88,10 @@ The goal of this project would be to implement a website that would manage this 
 </ul>
 </details>
 
+## Pert and Gantt Charts
+
+[Pert Chart](https://ricardopdffiles.s3.us-west-1.amazonaws.com/PERT+chart.pdf)
+
 
 ## 📝 Status Reports
 
