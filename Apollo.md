@@ -88,9 +88,10 @@ The goal of this project would be to implement a website that would manage this 
 </ul>
 </details>
 
-## Pert and Gantt Charts
+## PERT and Gantt Charts
 
-[Pert Chart](https://ricardopdffiles.s3.us-west-1.amazonaws.com/PERT+chart.pdf)
+- [PERT Chart](https://ricardopdffiles.s3.us-west-1.amazonaws.com/PERT+chart.pdf)
+- [Gantt Chart](https://docs.google.com/spreadsheets/d/1pfCczUx53x30TGa4dokcQQEcF2aSefhNgE7zCUnD4eY/edit#gid=0)
 
 
 ## 📝 Status Reports
