@@ -76,6 +76,7 @@ The goal of this project would be to implement a website that would manage this 
 <br>
 <ul>
   <li>Create dashboards for teachers to keep track of students progress</li>
+  <li>Two different views - Students can see their cards and teachers can see their student's progress</li>
 </ul>
 </details>
 
