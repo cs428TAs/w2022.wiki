@@ -8,7 +8,9 @@ The app has opportunities for more features, like tracking birthdays, anniversar
 
 # Deliverables
 [Requirements](https://docs.google.com/document/d/1-21ORXxFqKQPEZ27wb9XFdWEZOi4NJ8vtkV9MlgFmOo/edit?usp=sharing)
+
 [PERT chart](todo)
+
 [GANTT chart](todo)
 
 # Status Reports
