@@ -20,9 +20,14 @@ Status report 2
 
 [Status Report 2 Excel File](https://github.com/code-a-dragon/Assets/blob/main/CS428-weekly-status-report2.xlsx)
 
+## Pert Chart
+### Critical path is in red
+
+![Pert Chart](https://github.com/code-a-dragon/Assets/blob/main/PertChart.png)
+
 ## Organizational Chart
 
-![](https://github.com/code-a-dragon/Assets/blob/main/Org_Chart.png)
+![Org Chart](https://github.com/code-a-dragon/Assets/blob/main/Org_Chart.png)
 
 ## Requirements Doc
 https://docs.google.com/document/d/1tlVtOnzzm_Etr4X3jd8AvcsWA4ytS-aIDGfG4rAy33M/edit
