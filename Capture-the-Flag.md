@@ -27,6 +27,9 @@ Status report 2
 ## Requirements Doc
 https://docs.google.com/document/d/1tlVtOnzzm_Etr4X3jd8AvcsWA4ytS-aIDGfG4rAy33M/edit
 
+## Economy Chart
+https://docs.google.com/spreadsheets/d/1GhD1fAqJpHTo0lWwuyJuwONlRT-Iss5qBENFYZ8CEEA/edit?usp=sharing
+
 ## Areas of Focus
 
 * Tower Defense Grid
