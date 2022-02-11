@@ -23,7 +23,7 @@ Status report 2
 ## Pert Chart
 ### Critical path is in red
 
-![Pert Chart](https://github.com/code-a-dragon/Assets/blob/main/PertChart.png)
+![Pert Chart](https://github.com/code-a-dragon/Assets/blob/main/Pert_Chart.jpeg)
 
 ## Organizational Chart
 
