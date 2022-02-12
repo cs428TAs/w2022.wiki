@@ -7,7 +7,7 @@ There is an unofficial disc golf course on BYU campus. I'm pretty sure it was ma
 * [org chart](https://drive.google.com/file/d/1e23z7txcDPZXkaCHEF0amDC91AEc0W7-/view?usp=sharing)
 * [requirements](https://docs.google.com/document/d/123fbswlLPMZgKAhkeDF3gGcxs2RN4_P7Vc05uXCvbDg/edit?usp=sharing)
 * [gantt chart](https://docs.google.com/spreadsheets/d/1Y8yOY0cmf4VJEEkxCcC3sKoBSeJXVKBAiCJ5n0UqBG8/edit?usp=sharing)
-* [pert chart](https://drive.google.com/file/d/1y6nhuMTpBjEDFjx5is4BisYwi4XhBVUM/view?usp=sharing)
+* [pert chart](https://drive.google.com/file/d/1zEDTIXHDm-8B9nbk8YHO91u1ZNcvp6n4/view?usp=sharing)
 * [status reports](https://drive.google.com/drive/folders/1SgG_pkS-KWRuvKFHfk-eo-FSjCrG2ZaS?usp=sharing)
 
 ## Features
