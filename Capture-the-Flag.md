@@ -27,6 +27,9 @@ Status report 3
 
 ![Pert Chart](https://github.com/code-a-dragon/Assets/blob/main/Pert_Chart.jpeg)
 
+## Gantt Chart Sheet
+https://docs.google.com/spreadsheets/d/1sGcBmmJE7zB7pYzfHLy4s1h7QgnQA385pdMQFbyo2zA/edit?usp=sharing
+
 ## Organizational Chart
 
 ![Org Chart](https://github.com/code-a-dragon/Assets/blob/main/Org_Chart.png)
