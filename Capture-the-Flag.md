@@ -14,7 +14,7 @@ https://github.com/code-a-dragon/Tower-Defense
 ## Status Reports
 
 Status report 3
-![Status Report 3 Image](https://github.com/code-a-dragon/Assets/blob/main/Screen%20Shot%202022-02-12%20at%206.49.51%20PM.png)
+![Status Report 3 Image](https://github.com/code-a-dragon/Assets/blob/main/Screen%20Shot%202022-02-12%20at%206.51.28%20PM.png)
 
 [Status Report 1 Excel File](https://github.com/code-a-dragon/Assets/blob/main/CS428-weekly-status-report1.xlsx)
 
