@@ -33,4 +33,4 @@ Buddy Study is an idea for a web app that allows students to study flashcards in
 
 ## PERT and Gantt Chart
 * [PERT chart](https://drive.google.com/file/d/1LRVtJXxJRj_r8FPAtCl4YIf_pExMNPMR/view?usp=sharing)
-* [Buddy Study Gantt Chart](https://docs.google.com/spreadsheets/d/1heGAoVDdm3DDBcl0YmE4WafEcxVLBvU69XhL3g9uA4k/edit#gid=1872070722)
+* [Buddy Study Gantt Chart](https://docs.google.com/spreadsheets/d/11K7Pmn2Y3iJlPSE4vNBwWlRPkeK4ibo1/edit usp=sharing&ouid=105272197688841654954&rtpof=true&sd=true)
