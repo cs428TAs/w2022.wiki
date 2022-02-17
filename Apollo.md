@@ -95,6 +95,10 @@ The goal of this project would be to implement a website that would manage this 
 - [PERT Chart](https://ricardopdffiles.s3.us-west-1.amazonaws.com/PERT+chart.pdf)
 - [Gantt Chart](https://docs.google.com/spreadsheets/d/1pfCczUx53x30TGa4dokcQQEcF2aSefhNgE7zCUnD4eY/edit#gid=0)
 
+## Architecture and Design Document
+
+- [Architecture Document](https://docs.google.com/document/d/1VmYnAYqMQDeMobS7aSynBdL2bUEuenbd-h3ZwUHF1Cg/edit)
+
 
 ## 📝 Status Reports
 
