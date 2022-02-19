@@ -13,7 +13,7 @@ The app has opportunities for more features, like tracking birthdays, anniversar
 
 [GANTT chart](https://drive.google.com/file/d/1WlOphvt6WINfNZR4chIQpQ0l5uFCTWMd/view?usp=sharing)
 
-[Architecture and Design] (https://docs.google.com/document/d/1mh774kHWOiz10JzgnZewwKkUPN_pCj2HP5GuCO_s1AM/edit?usp=sharing)
+[Architecture and Design](https://docs.google.com/document/d/1mh774kHWOiz10JzgnZewwKkUPN_pCj2HP5GuCO_s1AM/edit?usp=sharing)
 
 # Status Reports
 
