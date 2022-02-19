@@ -40,6 +40,9 @@ https://docs.google.com/document/d/1tlVtOnzzm_Etr4X3jd8AvcsWA4ytS-aIDGfG4rAy33M/
 ## Economy Chart
 https://docs.google.com/spreadsheets/d/1GhD1fAqJpHTo0lWwuyJuwONlRT-Iss5qBENFYZ8CEEA/edit?usp=sharing
 
+## Architecture & Design Document
+https://docs.google.com/document/d/1q2W1Ap9rec6nnS0_o5Otl7ZbzoBZIFFUSGeKer00iI8/edit?usp=sharing
+
 ## Areas of Focus
 
 * Tower Defense Grid
