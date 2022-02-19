@@ -37,4 +37,4 @@ Buddy Study is an idea for a web app that allows students to study flashcards in
 * [Buddy Study Gantt Chart](https://docs.google.com/spreadsheets/d/11K7Pmn2Y3iJlPSE4vNBwWlRPkeK4ibo1/edit?usp=sharing&ouid=105272197688841654954&rtpof=true&sd=true)
 
 ## Design Document
-* [Design Document] (https://drive.google.com/file/d/15VJDbRPcUfq9GoCL4RTQlvdOhU0rNNh1/view?usp=sharing)
+* [Design Document](https://drive.google.com/file/d/15VJDbRPcUfq9GoCL4RTQlvdOhU0rNNh1/view?usp=sharing)
