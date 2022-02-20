@@ -13,14 +13,17 @@ https://github.com/code-a-dragon/Tower-Defense
 
 ## Status Reports
 
-Status report 3
-![Status Report 3 Image](https://github.com/code-a-dragon/Assets/blob/main/Screen%20Shot%202022-02-12%20at%206.51.28%20PM.png)
+Status report 4
+
+![Status Report 4](https://github.com/code-a-dragon/Assets/blob/main/Screen%20Shot%202022-02-19%20at%208.57.44%20PM.png)
 
 [Status Report 1 Excel File](https://github.com/code-a-dragon/Assets/blob/main/CS428-weekly-status-report1.xlsx)
 
 [Status Report 2 Excel File](https://github.com/code-a-dragon/Assets/blob/main/CS428-weekly-status-report2.xlsx)
 
 [Status Report 3 Excel File](https://github.com/code-a-dragon/Assets/blob/main/CS428-weekly-status-report3.xlsx)
+
+[Status Report 4 Excel File](https://github.com/code-a-dragon/Assets/blob/main/CS428-weekly-status-report4.xlsx)
 
 ## Pert Chart
 ### Critical path is in red
