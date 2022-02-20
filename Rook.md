@@ -29,4 +29,4 @@ I would propose making a game of Rook that can be multiplayer. This would likely
 
 [2-12-22](https://docs.google.com/spreadsheets/d/1Gw4oCHfzYkIBXir5fugW0YOoO17CapKxQ_E-ZThYEA0/edit?usp=sharing)
 
-[2-19-22]()
+[2-19-22](https://docs.google.com/spreadsheets/d/1UEj5A-1YPW-KRnEK-X14miqsyYkKgpdE5y0VnmACgcA/edit?usp=sharing)
