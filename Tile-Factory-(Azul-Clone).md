@@ -25,6 +25,7 @@ We would build an AWS server (running on Fargate or using Lambda and DynamoDB) t
 - [Feb 5](https://docs.google.com/spreadsheets/d/e/2PACX-1vQFyhoppIU8DKgH5AUfKcgU2Kuak_4sNpZmLkXEsKosLWA_2zd7da6YMrNhvWTlqvRzEyEowQOAjqQ4/pubhtml?gid=795975718&single=true)
 - [Feb 12](https://docs.google.com/spreadsheets/d/e/2PACX-1vQFyhoppIU8DKgH5AUfKcgU2Kuak_4sNpZmLkXEsKosLWA_2zd7da6YMrNhvWTlqvRzEyEowQOAjqQ4/pubhtml?gid=223590886&single=true)
 - [Feb 19](https://docs.google.com/spreadsheets/d/e/2PACX-1vQFyhoppIU8DKgH5AUfKcgU2Kuak_4sNpZmLkXEsKosLWA_2zd7da6YMrNhvWTlqvRzEyEowQOAjqQ4/pubhtml?gid=1901616711&single=true)
+- [Feb 26](https://docs.google.com/spreadsheets/d/e/2PACX-1vQFyhoppIU8DKgH5AUfKcgU2Kuak_4sNpZmLkXEsKosLWA_2zd7da6YMrNhvWTlqvRzEyEowQOAjqQ4/pubhtml?gid=2108688335&single=true)
 
 # Deliverables
 
