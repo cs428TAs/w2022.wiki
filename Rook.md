@@ -22,6 +22,8 @@ I would propose making a game of Rook that can be multiplayer. This would likely
 
 [Architecture and Design Docs](https://docs.google.com/document/d/1X6t3ZTFQ6liZ3Fe3_rh_UltwW6_utpnzvVkh9rBqoxM/edit)
 
+[Testing plan](https://docs.google.com/document/d/1vHAdcapQAex1_ELjjdq4E8tsuzxmv9jp-W5vei9wI9g/edit?usp=sharing)
+
 ## Progress Reports
 [1-29-22](https://github.com/ttocsneb/Rook/raw/wikifiles/Rook%20Progress%20Report%201-29-22.xlsx)
 
