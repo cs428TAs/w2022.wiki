@@ -90,15 +90,18 @@ The goal of this project would be to implement a website that would manage this 
 </ul>
 </details>
 
-## PERT and Gantt Charts
+## 📈 PERT and Gantt Charts
 
 - [PERT Chart](https://ricardopdffiles.s3.us-west-1.amazonaws.com/PERT+chart.pdf)
 - [Gantt Chart](https://docs.google.com/spreadsheets/d/1pfCczUx53x30TGa4dokcQQEcF2aSefhNgE7zCUnD4eY/edit#gid=0)
 
-## Architecture and Design Document
+## 🏢 Architecture and Design Document
 
 - [Architecture Document](https://docs.google.com/document/d/1VmYnAYqMQDeMobS7aSynBdL2bUEuenbd-h3ZwUHF1Cg/edit)
 
+## 📅 Testing and SQA Plan
+
+- [Test/SQA Plan](https://docs.google.com/document/d/1AsGjSyMuDRRgW74VLGHby_H1I_3t4of-eQGxR7wKyQQ/edit)
 
 ## 📝 Status Reports
 
