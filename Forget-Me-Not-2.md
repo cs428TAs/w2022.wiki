@@ -46,6 +46,7 @@ Taeho Kim (UI/UX Developer)
 * [PERT Chart](https://docs.google.com/drawings/d/1d5pMAnfe9lU8PMiRvPy2G6Uupe-YmtwSuDWizkoNKL4/edit?usp=sharing)
 * [Gantt Chart](https://docs.google.com/spreadsheets/d/15El57PtXBkfZmoGB21nOa0UpZwpkgd09ZvFTvK9E1Xs/edit?usp=sharing)
 * [Architecture & Design Doc](https://docs.google.com/document/d/1LzB9XmmGLRWcryobR12gYvuK-zSCp_iIUJfU_9mjYXg/edit?usp=sharing)
+* [Testing Plan](https://docs.google.com/document/d/1oT5JsFhcgnmg2HXuFJJaeI0lLe0cl7_hVrkC6paGrQ8/edit?usp=sharing)
 
 # Approach
 We're going to build a mobile app (likely using Flutter) that has the following features:
