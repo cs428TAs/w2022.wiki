@@ -40,3 +40,6 @@ Buddy Study is an idea for a web app that allows students to study flashcards in
 
 ## Design Document
 * [Design Document](https://drive.google.com/file/d/15VJDbRPcUfq9GoCL4RTQlvdOhU0rNNh1/view?usp=sharing)
+
+## Test Plan
+* [BuddyStudy Test Plan](https://docs.google.com/document/d/1MUJSAdd4v4F3iRvJAkH1UL0pbL6LUO7iber0ZKZpxC0/edit?usp=sharing)
