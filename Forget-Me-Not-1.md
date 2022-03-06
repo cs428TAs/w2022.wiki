@@ -15,6 +15,8 @@ The app has opportunities for more features, like tracking birthdays, anniversar
 
 [Architecture and Design](https://docs.google.com/document/d/1mh774kHWOiz10JzgnZewwKkUPN_pCj2HP5GuCO_s1AM/edit?usp=sharing)
 
+[Test Plan](https://docs.google.com/document/d/1JrqnTzcyi2RNVh9FJfmNXU_jZGae6n2nR_xuCQaVr5c/edit?usp=sharing)
+
 # Status Reports
 
 [Status Report 1](https://docs.google.com/spreadsheets/d/1__3ia9xwHmzaYSXZal5Lr5LlgIdOai46BRUbn_BDoSo/edit#gid=769826886)
