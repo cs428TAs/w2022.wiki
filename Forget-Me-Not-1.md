@@ -31,6 +31,8 @@ The app has opportunities for more features, like tracking birthdays, anniversar
 
 [Status Report 6](https://docs.google.com/spreadsheets/d/1gVfKsdZyLF_46ih_PStQhuGOl0ZplWsAWcxzFFI_8u8/edit?usp=sharing)
 
+[Status Report 7](https://docs.google.com/spreadsheets/d/1oIl7adaRUSnu5vScCv6PLBHZdLBUx0Nala1l--cBOSw/edit?usp=sharing)
+
 # Team Members
 - Gary Crye
 - Adara Park
