@@ -1,5 +1,4 @@
 # Capture the Flag
-<img width="982" alt="Screen Shot 2022-03-12 at 8 28 28 PM" src="https://user-images.githubusercontent.com/70030245/158043746-6efc2d9b-6da8-4f64-9572-086478aabf12.png">
 
 ## Tower Defense Game
 
@@ -17,7 +16,7 @@ https://github.com/code-a-dragon/Tower-Defense
 
 Status report 6
 
-![Status Report 6](https://github.com/code-a-dragon/Assets/blob/main/Screen%20Shot%202022-03-05%20at%207.10.27%20PM.png)
+<img width="982" alt="Screen Shot 2022-03-12 at 8 28 28 PM" src="https://user-images.githubusercontent.com/70030245/158043746-6efc2d9b-6da8-4f64-9572-086478aabf12.png">
 
 [Status Report 1 Excel File](https://github.com/code-a-dragon/Assets/blob/main/CS428-weekly-status-report1.xlsx)
 
@@ -30,6 +29,8 @@ Status report 6
 [Status Report 5 Excel File](https://github.com/code-a-dragon/Assets/blob/main/CS428-weekly-status-report5.xlsx)
 
 [Status Report 6 Excel File](https://github.com/code-a-dragon/Assets/blob/main/CS428-weekly-status-report6.xlsx)
+
+[Status Report 7 Excel File](https://github.com/code-a-dragon/Assets/blob/main/CS428-weekly-status-report7.xlsx)
 
 ## Pert Chart
 ### Critical path is in red
