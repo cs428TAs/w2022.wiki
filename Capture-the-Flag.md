@@ -1,4 +1,6 @@
 # Capture the Flag
+<img width="982" alt="Screen Shot 2022-03-12 at 8 28 28 PM" src="https://user-images.githubusercontent.com/70030245/158043746-6efc2d9b-6da8-4f64-9572-086478aabf12.png">
+
 ## Tower Defense Game
 
 Simple, futuristic, tower defense game. The goal is to get defend your flag from endless swarms of enemy units.
