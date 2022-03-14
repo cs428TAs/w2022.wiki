@@ -40,6 +40,7 @@ Taeho Kim (UI/UX Developer)
 * [Report 4](https://docs.google.com/spreadsheets/d/1ChMINIlOb1YO7N3oyRbhAFhCPTQCZ-zXgY63JY60CSo/edit?usp=sharing)
 * [Report 5](https://docs.google.com/spreadsheets/d/1FeovgC3TTjA4MFnOWtKGkJDWf-c0Pt-a_K8faYq54Pc/edit?usp=sharing)
 * [Report 6](https://docs.google.com/spreadsheets/d/1zGL1Tky9TGD9NtnUX2PQJ09p00sOPGyBFoaGishP8OU/edit?usp=sharing)
+* [Report 7](https://docs.google.com/spreadsheets/d/1E1uH4wzA_FM8esDmIDoypEcLuH0_DrdItWU2YICkMxU/edit?usp=sharing)
 
 # Deliverables
 * [Org Chart](https://drive.google.com/file/d/1v6DotF1ZMhPqlxSeJTZla1_8sgqTolEh/view?usp=sharing)
