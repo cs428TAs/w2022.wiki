@@ -35,6 +35,7 @@ Buddy Study is an idea for a web app that allows students to study flashcards in
 * [Status Report 2/26/2022](https://drive.google.com/file/d/1aTcp95jyFxx2niYnx-JqnaBvaEoytkHl/view?usp=sharing)
 * [Status Report 3/5/2022](https://drive.google.com/file/d/1HjfEdMNPZuObedSisutOjty1Q1EEOw7m/view?usp=sharing)
 * [Status Report 3/12/2022](https://drive.google.com/file/d/16MRoXoE9j4XFxw_uOH65Gbc9NPIOrpJI/view?usp=sharing)
+* [Status Report 3/19/2022](https://drive.google.com/file/d/1Fsu9eASNqqS1-7wO9VNQ0OEZqZDEetr5/view?usp=sharing)
 
 ## PERT and Gantt Chart
 * [PERT chart](https://drive.google.com/file/d/1LRVtJXxJRj_r8FPAtCl4YIf_pExMNPMR/view?usp=sharing)
