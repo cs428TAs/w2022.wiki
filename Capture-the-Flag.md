@@ -16,7 +16,7 @@ https://github.com/code-a-dragon/Tower-Defense
 
 Status report 8
 
-<img width="981" alt="Screen Shot 2022-03-19 at 11 31 31 PM" src="https://user-images.githubusercontent.com/70030245/159149618-b0b119e7-5904-45c1-9aee-14dfdbcf2ac4.png">
+<img width="981" alt="Screen Shot 2022-03-19 at 11 33 29 PM" src="https://user-images.githubusercontent.com/70030245/159149657-20b45007-4445-4b25-a6b0-d989d25ddc62.png">
 
 [Status Report 1 Excel File](https://github.com/code-a-dragon/Assets/blob/main/CS428-weekly-status-report1.xlsx)
 
