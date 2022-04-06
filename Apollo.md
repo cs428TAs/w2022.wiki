@@ -114,3 +114,4 @@ The goal of this project would be to implement a website that would manage this 
 - [Mar 12th 2022](https://docs.google.com/spreadsheets/d/1tWf2Voy-qwMJpJ89To4Om-IBXHNOnhig/edit#gid=1350163434)
 - [Mar 19th 2022](https://docs.google.com/spreadsheets/d/140WXtQpSpc8Y1I0BS2lBnX0REgon9k32/edit#gid=1350163434)
 - [Apr 2nd 2022](https://docs.google.com/spreadsheets/d/1mEzZyjju6YUKOIqryJwUlkh0vBVDq5kj/edit#gid=1350163434)
+- [Apr 9th 2022](https://docs.google.com/spreadsheets/d/1CPmcowj9qeiKLNRxUmy0_eQZgl93lIri/edit#gid=1350163434)
