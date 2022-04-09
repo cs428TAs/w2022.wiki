@@ -44,3 +44,5 @@ I would propose making a game of Rook that can be multiplayer. This would likely
 [3-26-22](https://docs.google.com/spreadsheets/d/12NaB7F-KZROrpc3Jko1HvqRTInIzcDgyGpL-7ObfXSU/edit?usp=sharing)
 
 [4-02-22](https://docs.google.com/spreadsheets/d/1bRBDqJIEA6IjaH5MXO0bdJvWebkWB6dqwu6gsaYSQa0/edit?usp=sharing)
+
+[4-09-22](https://docs.google.com/spreadsheets/d/1vUtZsrTFRKZjOPTte2Pco3Qvc2I6VyA10PPVWVFA2io/edit?usp=sharing)
