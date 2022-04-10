@@ -16,8 +16,7 @@ https://github.com/code-a-dragon/Tower-Defense
 
 Status report 10
 
-<img width="980" alt="Screen Shot 2022-04-02 at 8 34 58 PM" src="https://user-images.githubusercontent.com/70030245/161408758-921192c3-4e29-401b-927e-8c263ecd4d9d.png">
-
+<img width="980" alt="Screen Shot 2022-04-09 at 11 12 58 PM" src="https://user-images.githubusercontent.com/70030245/162602453-75b94304-5f88-4ab4-9807-a5502f1a1364.png">
 
 [Status Report 1 Excel File](https://github.com/code-a-dragon/Assets/blob/main/CS428-weekly-status-report1.xlsx)
 
@@ -38,6 +37,9 @@ Status report 10
 [CS428-weekly-status-report9.xlsx](https://github.com/cs428TAs/w2022/files/8357040/CS428-weekly-status-report9.xlsx)
 
 [CS428-weekly-status-report10.xlsx](https://github.com/cs428TAs/w2022/files/8403705/CS428-weekly-status-report10.xlsx)
+
+[CS428-weekly-status-report11.xlsx](https://github.com/cs428TAs/w2022/files/8458293/CS428-weekly-status-report11.xlsx)
+
 
 ## Pert Chart
 ### Critical path is in red
