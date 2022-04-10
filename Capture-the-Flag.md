@@ -16,7 +16,8 @@ https://github.com/code-a-dragon/Tower-Defense
 
 Status report 11
 
-<img width="980" alt="Screen Shot 2022-04-09 at 11 12 58 PM" src="https://user-images.githubusercontent.com/70030245/162602453-75b94304-5f88-4ab4-9807-a5502f1a1364.png">
+<img width="980" alt="Screen Shot 2022-04-09 at 11 30 42 PM" src="https://user-images.githubusercontent.com/70030245/162602908-2ff515a3-947c-4f93-a37e-d967a7645b49.png">
+
 
 [Status Report 1 Excel File](https://github.com/code-a-dragon/Assets/blob/main/CS428-weekly-status-report1.xlsx)
 
@@ -38,7 +39,7 @@ Status report 11
 
 [CS428-weekly-status-report10.xlsx](https://github.com/cs428TAs/w2022/files/8403705/CS428-weekly-status-report10.xlsx)
 
-[CS428-weekly-status-report11.xlsx](https://github.com/cs428TAs/w2022/files/8458293/CS428-weekly-status-report11.xlsx)
+[CS428-weekly-status-report11.xlsx](https://github.com/cs428TAs/w2022/files/8458342/CS428-weekly-status-report11.xlsx)
 
 
 ## Pert Chart
